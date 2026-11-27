@@ -1,0 +1,15 @@
+.git
+.gitignore
+**/.env
+**/.env.*
+**/node_modules
+**/tests
+Dockerfile
+.dockerignore
+nginx.conf
+modaflow/server
+modaflow/Dockerfile
+modaflow/.dockerignore
+modaflow/package.json
+modaflow/package-lock.json
+fedapabeni/herramientas
