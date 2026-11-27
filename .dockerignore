@@ -6,7 +6,6 @@
 **/tests
 Dockerfile
 .dockerignore
-nginx.conf
 modaflow/server
 modaflow/Dockerfile
 modaflow/.dockerignore

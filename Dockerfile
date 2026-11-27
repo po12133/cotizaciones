@@ -3,6 +3,7 @@
 # "apk upgrade" aplica los parches de Alpine publicados después de la imagen base.
 FROM nginx:alpine-slim
 RUN apk upgrade --no-cache
-COPY nginx.conf /etc/nginx/conf.d/default.conf
 COPY --chown=nginx:nginx . /usr/share/nginx/html
+# La configuración viaja con el sitio y se mueve a su lugar para que no quede publicada.
+RUN mv /usr/share/nginx/html/nginx.conf /etc/nginx/conf.d/default.conf
 EXPOSE 80
