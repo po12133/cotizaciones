@@ -1,0 +1,14 @@
+{
+  "name": "MEMIN · Pide online",
+  "short_name": "MEMIN",
+  "description": "Bubble tea y perlas explosivas en Oruro. Prototipo de demostración.",
+  "lang": "es",
+  "start_url": "index.html?utm_source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5F1DB",
+  "theme_color": "#3D4498",
+  "icons": [
+    { "src": "../recursos/logos/memin-isotipo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

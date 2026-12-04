@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 96" role="img" aria-label="AMICORNIOS (marca provisional)">
+  <title>AMICORNIOS — marca tipográfica provisional</title>
+  <rect x="4" y="8" width="80" height="80" rx="18" fill="#111827"/>
+  <path d="M26 72 44 22l18 50" fill="none" stroke="#E9C46A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M33 56h22" stroke="#E9C46A" stroke-width="7" stroke-linecap="round"/>
+  <path d="M58 18l10-8-1 12" fill="#8ECAE6"/>
+  <text x="102" y="58" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="38" fill="#111827" letter-spacing="3">AMICORNIOS</text>
+  <text x="104" y="82" font-family="Inter, Arial, sans-serif" font-weight="500" font-size="14" fill="#6B7280" letter-spacing="4">SOFTWARE A MEDIDA</text>
+</svg>

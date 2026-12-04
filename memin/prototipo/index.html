@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>MEMIN · Bubble tea y perlas explosivas en Oruro · Pide online</title>
+  <meta name="description" content="Pide tu bubble tea, fruit tea, milk tea, rolls y mochis de MEMIN en Oruro. Personaliza tu bebida, paga con QR y sigue tu pedido.">
+  <meta property="og:title" content="MEMIN · Pide online">
+  <meta property="og:description" content="Más que bubble tea. Personaliza tu bebida y paga con QR.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="../recursos/banners/hero.svg">
+  <meta name="theme-color" content="#3D4498">
+  <link rel="icon" href="../recursos/logos/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/tienda.css">
+</head>
+<body>
+  <div id="site-head"></div>
+  <main id="main">
+    <section class="hero wrap" aria-label="Promociones destacadas">
+      <div class="carousel" id="carousel"><div class="skeleton" style="height:420px"></div></div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="h-cats">
+      <div class="sec-head"><h2 id="h-cats">¿Qué se te antoja?</h2><a href="menu.html">Ver menú <span data-icon="arrow-right" data-size="16"></span></a></div>
+      <div class="cats" id="cats"></div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="h-feat">
+      <div class="sec-head"><div><span class="eyebrow">Recomendados</span><h2 id="h-feat">Destacados</h2></div><a href="menu.html?f=featured">Ver todos <span data-icon="arrow-right" data-size="16"></span></a></div>
+      <div class="hscroll" id="featured"></div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="h-promos">
+      <div class="sec-head"><div><span class="eyebrow">Ahorra</span><h2 id="h-promos">Promociones</h2></div><a href="promociones.html">Ver promociones <span data-icon="arrow-right" data-size="16"></span></a></div>
+      <div class="promo-band" id="promos"></div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="h-best">
+      <div class="sec-head"><div><span class="eyebrow">Lo que más se pide</span><h2 id="h-best">Más vendidos</h2></div><a href="menu.html?sort=best">Ver más <span data-icon="arrow-right" data-size="16"></span></a></div>
+      <div class="hscroll" id="best"></div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="h-new">
+      <div class="sec-head"><div><span class="eyebrow">Recién llegados</span><h2 id="h-new">Novedades</h2></div><a href="menu.html?f=new">Ver novedades <span data-icon="arrow-right" data-size="16"></span></a></div>
+      <div class="hscroll" id="news"></div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="h-combos">
+      <div class="sec-head"><div><span class="eyebrow">Para compartir</span><h2 id="h-combos">Combos</h2></div><a href="menu.html?cat=combos">Ver combos <span data-icon="arrow-right" data-size="16"></span></a></div>
+      <div class="grid" id="combos"></div>
+    </section>
+
+    <section class="section wrap reveal" aria-labelledby="h-about">
+      <div class="about">
+        <div>
+          <span class="eyebrow">Sobre MEMIN</span>
+          <h2 id="h-about">Más que bubble tea</h2>
+          <p>MEMIN es una tienda de bubble tea y perlas explosivas de Oruro. Bubble tea, fruit tea, milk tea, bebidas especiales, rolls y mochis para pedir online, recoger en tienda o recibir en casa.</p>
+          <p class="small muted">Texto de demostración basado en la biografía pública de @memin.bo («Oruro, Bo · Más que bubble tea · Perlas explosivas»). MEMIN debe revisarlo antes de publicar.</p>
+          <div class="about-facts" id="facts"></div>
+        </div>
+        <img src="../recursos/banners/hero.svg" alt="Ilustración provisional de tres bubble teas" width="420" height="420" loading="lazy">
+      </div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="h-branches">
+      <div class="sec-head"><div><span class="eyebrow">Visítanos</span><h2 id="h-branches">Sucursales y horarios</h2></div><a href="sucursales.html">Ver detalle <span data-icon="arrow-right" data-size="16"></span></a></div>
+      <div class="branch-cards" id="branches"></div>
+    </section>
+
+    <section class="section wrap faq" id="faq" aria-labelledby="h-faq">
+      <div class="sec-head"><h2 id="h-faq">Preguntas frecuentes</h2></div>
+      <div id="faqs"></div>
+    </section>
+  </main>
+  <div id="site-foot"></div>
+
+  <script src="../recursos/iconos/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/notificaciones.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/tienda.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

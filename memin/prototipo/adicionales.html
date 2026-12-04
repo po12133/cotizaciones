@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amplía tu plataforma · Módulos opcionales · MEMIN Online</title>
+  <meta name="description" content="Vistas previas interactivas de los módulos opcionales que MEMIN puede sumar a su plataforma de pedidos.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#3D4498">
+  <link rel="icon" href="../recursos/logos/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/adicionales.css">
+</head>
+<body class="addons">
+  <div class="demo-bar"><span data-icon="info" data-size="14"></span><span>Página de demostración de módulos opcionales. Las vistas marcadas como conceptuales usan datos simulados y no forman parte del desarrollo base.</span><a href="index.html">Tienda</a><a href="../cotizacion/index.html#simulador">Cotización</a><a href="../index.html">Presentación</a></div>
+  <header class="ad-hero">
+    <div class="wrap">
+      <a class="ad-logo" href="../index.html"><img src="../recursos/logos/memin-blanco.svg" alt="MEMIN" width="120" height="40"></a>
+      <p class="kicker">Amplía tu plataforma</p>
+      <h1>Módulos que MEMIN puede sumar cuando lo necesite</h1>
+      <p class="lead">El desarrollo base de 5.000 Bs ya incluye la tienda, el panel, los pagos QR, el panel operativo y los avisos por WhatsApp al personal y por correo. Estos módulos son opcionales: pruébalos y agrégalos a la cotización.</p>
+      <div class="legend"><span class="badge ok"><span data-icon="circle-check" data-size="14"></span>Funcional en el prototipo</span><span class="badge muted"><span data-icon="eye" data-size="14"></span>Demostración conceptual</span></div>
+    </div>
+  </header>
+  <main class="wrap ad-main">
+    <div class="ad-filters" role="group" aria-label="Filtrar módulos">
+      <button class="chip" data-f="all" aria-pressed="true">Todos</button>
+      <button class="chip" data-f="fidelizacion" aria-pressed="false">Fidelización</button>
+      <button class="chip" data-f="local" aria-pressed="false">En el local</button>
+      <button class="chip" data-f="operacion" aria-pressed="false">Operación</button>
+      <button class="chip" data-f="marketing" aria-pressed="false">Marketing</button>
+      <button class="chip" data-f="crecimiento" aria-pressed="false">Crecimiento</button>
+    </div>
+    <div class="ad-grid" id="grid"></div>
+  </main>
+  <aside class="ad-bar" id="bar" aria-live="polite"></aside>
+  <script src="../recursos/iconos/icons.js"></script>
+  <script src="../recursos/js/precios.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/notificaciones.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/adicionales.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img">
+  <rect width="600" height="600" fill="#F5F1DB"/>
+  <path d="M290 74c140-6 236 92 232 226-4 140-106 232-236 230-132-2-222-98-218-234 4-128 96-216 222-222z" fill="#DCD3F2"/>
+  <path d="M250 150c-14-26 14-40 0-66M300 150c-14-26 14-40 0-66M350 150c-14-26 14-40 0-66" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".9"/>
+  <path d="M400 260h28a46 46 0 0 1 0 92h-30" fill="none" stroke="#23285F" stroke-width="16"/>
+  <path d="M180 200h240v200a80 80 0 0 1-80 80h-80a80 80 0 0 1-80-80z" fill="#fff" stroke="#23285F" stroke-width="6"/>
+  <ellipse cx="300" cy="206" rx="112" ry="20" fill="#A98BD6"/>
+  <path d="M232 204c20-12 40 8 68-2s48-8 68 2" fill="none" stroke="#F7EBDD" stroke-width="8" stroke-linecap="round"/>
+  <rect x="190" y="300" width="220" height="40" fill="#A98BD6" opacity=".9"/>
+  <ellipse cx="300" cy="500" rx="150" ry="18" fill="#23285F" opacity=".12"/>
+  <text x="300" y="584" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-size="13" font-weight="700" fill="#23285F" opacity=".38" letter-spacing="2">IMAGEN PROVISIONAL</text>
+</svg>

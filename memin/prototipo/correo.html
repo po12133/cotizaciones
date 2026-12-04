@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Correo simulado · MEMIN Online</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#1F2350">
+  <link rel="icon" href="../recursos/logos/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/sim.css">
+</head>
+<body class="sim mail">
+  <div class="sim-banner" role="note"><span data-icon="triangle-alert" data-size="16"></span><span>Simulación: bandeja de demostración. No se envía ningún correo real.</span><span class="spacer"></span><a href="admin.html#/notificaciones">Configurar correos</a><a href="whatsapp.html">WhatsApp simulado</a><a href="../index.html">Presentación</a></div>
+  <div class="sim-app" id="app">
+    <aside class="sim-side">
+      <div class="sim-side-head">
+        <h1><span data-icon="inbox" data-size="22"></span>Bandeja de entrada</h1>
+        <div class="mail-tabs" role="group" aria-label="Buzón">
+          <button type="button" data-box="admin">Administración</button>
+          <button type="button" data-box="cliente">Clientes</button>
+        </div>
+        <label class="sr-only" for="para">Destinatario</label>
+        <select class="input" id="para"></select>
+        <label class="sr-only" for="q">Buscar correo</label>
+        <input class="input" id="q" type="search" placeholder="Buscar por asunto o pedido" autocomplete="off">
+      </div>
+      <nav class="sim-list" id="list" aria-label="Correos"></nav>
+    </aside>
+    <section class="sim-main" id="main" aria-live="polite"></section>
+  </div>
+  <script src="../recursos/iconos/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/notificaciones.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/correo.js"></script>
+</body>
+</html>

@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>COT-MEM-001 · MEMIN ONLINE · Cotización de AMICORNIOS</title>
+  <meta name="description" content="Propuesta comercial de AMICORNIOS para MEMIN: plataforma propia de pedidos y ventas digitales con pagos QR, panel administrativo y notificaciones.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#111827">
+  <link rel="icon" href="../recursos/logos/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="toolbar no-print" role="toolbar" aria-label="Acciones de la cotización">
+    <a class="tb-brand" href="../index.html"><img src="../recursos/logos/amicornios-provisional.svg" alt="AMICORNIOS" width="130" height="30"></a>
+    <nav class="tb-nav" aria-label="Secciones">
+      <a href="#resumen">Resumen</a><a href="#inversion">Inversión</a><a href="#pagosya">Pagos QR</a><a href="#planes">Planes</a><a href="#modulos">Módulos</a><a href="#simulador">Simulador</a><a href="#cronograma">Cronograma</a>
+    </nav>
+    <span class="tb-spacer"></span>
+    <a class="tb-btn ghost" href="../prototipo/index.html" target="_blank"><span data-icon="monitor-smartphone" data-size="16"></span>Prototipo</a>
+    <button class="tb-btn ghost" type="button" id="btn-reset" title="Volver a los valores de la propuesta"><span data-icon="rotate-ccw" data-size="16"></span>Restablecer</button>
+    <button class="tb-btn" type="button" id="btn-print"><span data-icon="printer" data-size="16"></span>Imprimir</button>
+    <button class="tb-btn gold" type="button" id="btn-pdf"><span data-icon="file-down" data-size="16"></span>Guardar PDF</button>
+  </div>
+
+  <main class="doc">
+    <!-- PORTADA -->
+    <section class="sheet cover" id="portada" aria-label="Portada">
+      <div class="cover-top">
+        <img src="../recursos/logos/amicornios-provisional.svg" alt="AMICORNIOS" width="210" height="48">
+        <span class="cover-code">COT-MEM-001</span>
+      </div>
+      <div class="cover-mid">
+        <p class="eyebrow">Propuesta comercial y técnica</p>
+        <h1>MEMIN ONLINE</h1>
+        <p class="cover-sub">Plataforma de pedidos y ventas digitales</p>
+        <div class="cover-client">
+          <img src="../recursos/logos/memin-provisional.svg" alt="MEMIN" width="150" height="50">
+          <div><span>Preparada para</span><b>MEMIN · Bubble tea y perlas explosivas</b><small>Oruro, Bolivia · @memin.bo · @meminpoppings</small></div>
+        </div>
+      </div>
+      <dl class="cover-meta">
+        <div><dt>Código</dt><dd>COT-MEM-001</dd></div>
+        <div><dt>Fecha de emisión</dt><dd>4 de diciembre de 2026</dd></div>
+        <div><dt>Validez</dt><dd>15 días · hasta el 19 de diciembre de 2026</dd></div>
+        <div><dt>Empresa desarrolladora</dt><dd>AMICORNIOS</dd></div>
+        <div><dt>Cliente</dt><dd>MEMIN</dd></div>
+        <div><dt>Portafolio</dt><dd><a href="https://soft.amicornios.com" target="_blank" rel="noopener">soft.amicornios.com</a></dd></div>
+      </dl>
+      <p class="cover-note">Los logotipos de esta propuesta son provisionales y se reemplazarán por los oficiales de cada marca. Importes expresados en bolivianos (Bs).</p>
+    </section>
+
+    <!-- 1. RESUMEN -->
+    <section class="sheet" id="resumen">
+      <header class="sec-head"><span class="sec-n">01</span><h2>Resumen ejecutivo</h2></header>
+      <p class="lead">Proponemos desarrollar para MEMIN una <b>plataforma propia de pedidos en línea</b>: un nuevo canal de ventas al que sus clientes llegan desde Instagram, TikTok o un enlace compartido, eligen y personalizan su bubble tea, pagan con QR por el monto exacto y reciben el seguimiento de su pedido, mientras el personal recibe el aviso al instante y prepara sin errores de transcripción.</p>
+      <p>Hoy gran parte de los pedidos dependen de conversaciones por WhatsApp: preguntar precios, confirmar sabores, enviar el QR, esperar el comprobante y verificarlo a mano. La plataforma automatiza ese recorrido y libera al equipo para atender y preparar.</p>
+      <div class="benefits">
+        <div><span data-icon="layers" data-size="20"></span><b>Catálogo digital</b><p>Todas las bebidas, rolls, mochis y combos con fotos, precios y disponibilidad por sucursal.</p></div>
+        <div><span data-icon="brand-instagram" data-size="20"></span><b>Pedidos desde redes</b><p>Enlaces directos a productos y promociones para la biografía, historias y videos.</p></div>
+        <div><span data-icon="message-circle" data-size="20"></span><b>Menos chats manuales</b><p>El cliente pide solo; WhatsApp queda para atención y consultas.</p></div>
+        <div><span data-icon="qr-code" data-size="20"></span><b>Pagos QR automáticos</b><p>QR por el monto exacto y confirmación automática del pago, sin revisar comprobantes.</p></div>
+        <div><span data-icon="bell-ring" data-size="20"></span><b>Aviso al personal</b><p>WhatsApp al administrador y al encargado de la sucursal en cuanto se confirma el pago.</p></div>
+        <div><span data-icon="mail" data-size="20"></span><b>Correos automáticos</b><p>Confirmaciones y cambios de estado para clientes y administración.</p></div>
+        <div><span data-icon="building-2" data-size="20"></span><b>Sucursales centralizadas</b><p>Horarios, pausas, productos y tarifas de cada local desde un solo panel.</p></div>
+        <div><span data-icon="cup-soda" data-size="20"></span><b>Bebidas a medida</b><p>Tamaño, azúcar, hielo, leche, perlas y toppings con precio calculado.</p></div>
+        <div><span data-icon="badge-percent" data-size="20"></span><b>Promociones</b><p>2x1, combos, descuentos y cupones con vigencia y condiciones.</p></div>
+        <div><span data-icon="route" data-size="20"></span><b>Seguimiento</b><p>El cliente ve en qué estado está su pedido sin escribir para preguntar.</p></div>
+        <div><span data-icon="chart-column" data-size="20"></span><b>Estadísticas</b><p>Ventas, productos más vendidos, horarios y origen de los pedidos.</p></div>
+        <div><span data-icon="rocket" data-size="20"></span><b>Lista para crecer</b><p>Base preparada para sumar fidelización, mesa, quiosco, POS o inventario.</p></div>
+      </div>
+      <div class="callout">
+        <span data-icon="monitor-smartphone" data-size="22"></span>
+        <p><b>Prototipo navegable incluido en esta propuesta.</b> Puede probar la tienda, el pago QR simulado, el panel administrativo, el panel operativo y las notificaciones simuladas antes de decidir. <span class="no-print"><a href="../prototipo/index.html" target="_blank">Abrir el prototipo</a>.</span></p>
+      </div>
+    </section>
+
+    <!-- 2. ALCANCE -->
+    <section class="sheet" id="alcance">
+      <header class="sec-head"><span class="sec-n">02</span><h2>Alcance funcional incluido</h2></header>
+      <p>El desarrollo base de <b>5.000 Bs</b> comprende los cinco bloques siguientes. Todo lo listado aquí está incluido; lo que no figura se cotiza aparte.</p>
+      <div class="scope">
+        <article><h3><span class="tag">A</span>Plataforma pública</h3>
+          <ul class="cols2"><li>Página de inicio y banners</li><li>Catálogo digital por categorías</li><li>Buscador y filtros</li><li>Detalle de producto</li><li>Destacados, más vendidos y relacionados</li><li>Personalización de bebidas</li><li>Tamaños, sabores y toppings</li><li>Carrito de compras</li><li>Selección de sucursal</li><li>Recojo en tienda</li><li>Delivery con tarifa configurable</li><li>Checkout sin crear cuenta</li><li>Pagos QR</li><li>Confirmación del pedido</li><li>Seguimiento del pedido</li><li>Promociones, combos y cupones</li><li>Horarios y sucursales</li><li>Preguntas frecuentes</li><li>Contacto, redes y botón de WhatsApp</li><li>Políticas de compra y privacidad</li><li>Términos y condiciones</li></ul></article>
+        <article><h3><span class="tag">B</span>Panel administrativo</h3>
+          <ul class="cols2"><li>Dashboard general</li><li>Productos y categorías</li><li>Variaciones y complementos</li><li>Pedidos</li><li>Clientes</li><li>Sucursales</li><li>Promociones, combos y cupones</li><li>Historial de pagos</li><li>Reportes básicos de ventas</li><li>Usuarios, roles y permisos</li><li>Banners</li><li>Horarios y modalidades de entrega</li><li>Tarifas de delivery</li><li>Configuración de notificaciones</li><li>Configuración general</li></ul></article>
+        <article><h3><span class="tag">C</span>Panel operativo</h3>
+          <ul class="cols2"><li>Recepción de pedidos</li><li>Alertas visuales y sonoras</li><li>Productos y personalizaciones</li><li>Estado de pago confirmado</li><li>Actualización de estados</li><li>Historial de pedidos</li><li>Filtro por sucursal</li><li>Impresión básica de comandas</li></ul></article>
+        <article><h3><span class="tag">D</span>Notificaciones incluidas</h3>
+          <ul><li><b>WhatsApp al personal o administrador</b> al confirmarse cada nuevo pedido</li><li>Destinatarios configurables por sucursal</li><li><b>Correo electrónico a clientes</b> y <b>a administradores</b></li><li>Historial básico, configuración de eventos y registro de errores de envío</li></ul>
+          <p class="mini warn-text"><span data-icon="info" data-size="14"></span>Las notificaciones automáticas por WhatsApp <b>a clientes</b> no están incluidas: son un módulo opcional de 800 Bs.</p></article>
+        <article class="wide"><h3><span class="tag">E</span>Funcionalidades comerciales y técnicas básicas</h3>
+          <ul class="cols3"><li>SEO básico</li><li>Metadatos para compartir en redes</li><li>Enlaces directos a productos y categorías</li><li>Enlaces compartibles de promociones</li><li>Google Analytics 4 básico (con la cuenta de MEMIN)</li><li>Eventos: ver producto, agregar al carrito, iniciar checkout y compra</li><li>Origen del tráfico con parámetros UTM</li><li>Diseño responsive</li><li>Optimización de imágenes</li><li>Seguridad básica</li><li>SSL mediante el plan de alojamiento</li><li>PWA básica instalable (sin app nativa ni push)</li><li>Disponibilidad de productos por sucursal</li><li>Bloqueo de pedidos fuera de horario</li><li>Pausa temporal de pedidos</li><li>Pedido mínimo configurable</li><li>Tiempo estimado de preparación</li></ul></article>
+      </div>
+      <p class="mini">No forman parte de los 5.000 Bs: inventario avanzado, facturación electrónica, POS, campañas comerciales automatizadas ni aplicaciones móviles nativas (ver «Amplía tu plataforma»).</p>
+    </section>
+
+    <!-- 3. INVERSIÓN -->
+    <section class="sheet" id="inversion">
+      <header class="sec-head"><span class="sec-n">03</span><h2>Cotización económica</h2></header>
+      <p>Inversión <b>única</b> de desarrollo. No es una suscripción: los servicios externos, el alojamiento, el dominio y el consumo de APIs se pagan por separado.</p>
+      <table class="tbl" id="tbl-base">
+        <thead><tr><th>Módulo o servicio</th><th class="num">Precio</th></tr></thead>
+        <tbody></tbody>
+        <tfoot><tr><th>Total desarrollo base</th><th class="num" data-bind="base"></th></tr></tfoot>
+      </table>
+      <div class="split">
+        <div class="kpi-box dark"><small>Inversión única de desarrollo</small><b data-bind="base"></b><span>Incluye WhatsApp al personal y correo electrónico</span></div>
+        <div class="kpi-box"><small>Con WhatsApp a clientes (opcional)</small><b>5.800 Bs</b><span>5.000 Bs + 800 Bs del módulo opcional</span></div>
+      </div>
+    </section>
+
+    <!-- 4. PAGOSYA -->
+    <section class="sheet" id="pagosya">
+      <header class="sec-head"><span class="sec-n">04</span><h2>Pasarela de pagos QR</h2></header>
+      <p>El sistema definitivo utilizará <b>PagosYA</b> mediante su API Embedded. El cliente paga con la app de su banco escaneando un QR generado por el <b>importe exacto</b> de su pedido; PagosYA avisa a la plataforma mediante un webhook firmado y el pedido pasa automáticamente a «pago confirmado». Según su sitio, PagosYA opera con BNB, BANECO y la red Enlace para cobros desde cualquier banco.</p>
+      <div class="split">
+        <article class="plan-card" data-py="comision">
+          <h3>Alternativa A · Plan por comisión</h3>
+          <ul class="kv"><li><span>Activación por única vez</span><b>49,90 Bs</b></li><li><span>Mensualidad</span><b>0 Bs</b></li><li><span>Comisión por pago confirmado</span><b>1%</b></li><li><span>Permanencia mínima</span><b>Sin permanencia</b></li></ul>
+          <p class="mini">QR integrado y confirmación automática. Condiciones según la información comercial proporcionada; <b>pendientes de confirmación escrita</b> con PagosYA (el monto de activación no figura publicado en su sitio).</p>
+        </article>
+        <article class="plan-card" data-py="fijo">
+          <h3>Alternativa B · Plan mensual fijo</h3>
+          <ul class="kv"><li><span>Mensualidad aproximada</span><b>250 Bs</b></li><li><span>Comisión por transacción</span><b>0%, por confirmar</b></li><li><span>Activación</span><b>Por confirmar</b></li><li><span>Límites y condiciones</span><b>Por confirmar</b></li></ul>
+          <p class="mini">Referencia verificada el 4/12/2026 en el sitio de PagosYA: plan <b>Checkout Web 249 Bs/mes</b> y plan <b>Embedded 349 Bs/mes</b>, ambos con 0% de comisión hasta 150.000 Bs mensuales. La integración Embedded en plan fijo podría costar 349 Bs: el simulador permite ajustar el importe.</p>
+        </article>
+      </div>
+      <div class="grid-2">
+        <div>
+          <h3 class="h3">Comparativa mensual</h3>
+          <table class="tbl compact" id="tbl-py"><thead><tr><th class="num">Ventas por QR</th><th class="num">Comisión 1%</th><th class="num">Plan fijo</th><th>Conviene</th></tr></thead><tbody></tbody></table>
+        </div>
+        <div>
+          <h3 class="h3">Costo mensual según ventas</h3>
+          <div id="chart-py" class="chart" role="img" aria-label="Gráfico: costo de la comisión del 1% frente al plan fijo según las ventas mensuales"></div>
+          <p class="mini">El punto de equilibrio está en <b data-bind="py-be"></b> mensuales procesados por la pasarela, sin considerar costos de activación. Por debajo conviene la comisión; por encima, el plan fijo.</p>
+        </div>
+      </div>
+      <div class="sim" id="sim-py">
+        <h3 class="h3"><span data-icon="calculator" data-size="18"></span>Simulador de pagos QR</h3>
+        <div class="sim-grid no-print">
+          <label>Ticket promedio (Bs)<input type="number" min="1" step="1" id="py-ticket" value="35"></label>
+          <label>Pedidos diarios<input type="number" min="0" step="1" id="py-day" value="25"></label>
+          <label>Días de atención al mes<input type="number" min="1" max="31" step="1" id="py-days" value="28"></label>
+          <label>% pagado por la pasarela<input type="number" min="0" max="100" step="5" id="py-share" value="80"></label>
+          <label>Plan fijo (Bs/mes)<input type="number" min="0" step="1" id="py-fixed" value="250"></label>
+        </div>
+        <p class="print-only print-params" id="py-params"></p>
+        <div class="results" id="py-results"></div>
+      </div>
+    </section>
+
+    <!-- 5. NOTIFICACIONES -->
+    <section class="sheet" id="notificaciones">
+      <header class="sec-head"><span class="sec-n">05</span><h2>Notificaciones</h2></header>
+      <div class="grid-2">
+        <article>
+          <h3 class="h3"><span class="pill ok">Incluido</span> WhatsApp al personal</h3>
+          <p>Al confirmarse el pago de un pedido, la plataforma envía un WhatsApp al administrador general y al encargado de la sucursal con el número de pedido, el cliente y su teléfono, la sucursal, los productos con cantidades, personalizaciones y toppings, observaciones, total, estado del pago, modalidad, dirección cuando corresponda y el enlace directo al pedido en el panel.</p>
+          <p class="mini">Configurable: número del administrador y de cada encargado, destinatarios activos, activación, plantilla, vista previa, envío de prueba, historial, estado de envío y reintento de mensajes fallidos. Se contempla un número emisor comercial.</p>
+        </article>
+        <div class="wa-sample" aria-label="Ejemplo de mensaje al personal">
+          <b>NUEVO PEDIDO CONFIRMADO</b><br><br>Pedido: #MEM-0025<br>Cliente: María<br>Sucursal: Parque de la Unión<br>Modalidad: Recojo en tienda<br><br>Productos:<br>- 1 Bubble Tea de Maracuyá<br>&nbsp;· Tamaño grande · Azúcar al 50%<br>&nbsp;· Poco hielo · Perlas explosivas adicionales<br>- 1 Roll de Oreo<br><br>Total: 45 Bs<br>Pago confirmado mediante QR.<br><br>Ver pedido: enlace al panel
+        </div>
+      </div>
+      <div class="grid-2">
+        <article>
+          <h3 class="h3"><span class="pill ok">Incluido</span> Correo electrónico</h3>
+          <p><b>A clientes</b> (el correo es opcional en el checkout): pedido registrado, pago confirmado, recibido, en preparación, listo para recoger, en camino, entregado y cancelado.</p>
+          <p><b>A administradores:</b> nuevo pedido confirmado, incidencias de pago, cancelaciones y errores relevantes de notificaciones.</p>
+          <p class="mini">Plantillas HTML responsive con logo, colores de MEMIN, resumen del pedido, estado, botón de seguimiento y contacto. Envío por SMTP o proveedor transaccional, con SPF, DKIM y DMARC configurados cuando exista acceso al dominio. Los costos del proveedor, si aplican, se pagan aparte.</p>
+        </article>
+        <article>
+          <h3 class="h3"><span class="pill">Opcional · 800 Bs</span> WhatsApp a clientes</h3>
+          <p>Mensajes automáticos al cliente cuando su pedido cambia de estado, con plantillas, variables, eventos activables, historial, reintentos, enlace de seguimiento y <b>consentimiento del cliente</b>.</p>
+          <p>Recomendamos empezar solo con <b>pago confirmado</b>, <b>listo para recoger</b> y <b>en camino</b> para controlar el consumo.</p>
+          <p class="total-line">Desarrollo con este módulo: <b>5.000 Bs + 800 Bs = 5.800 Bs</b>. No incluye el consumo de mensajes. <span class="print-only" data-bind="wa-mod-print"></span></p>
+          <label class="check no-print"><input type="checkbox" data-mod="wa-clientes"> Agregar WhatsApp a clientes a esta cotización</label>
+
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. COSTOS WHATSAPP -->
+    <section class="sheet" id="whatsapp">
+      <header class="sec-head"><span class="sec-n">06</span><h2>Costos de WhatsApp Business</h2></header>
+      <p>El sistema definitivo usará la <b>WhatsApp Business Platform (Cloud API de Meta)</b> o un proveedor oficial compatible. No se utilizarán automatizaciones no oficiales de WhatsApp Web en producción.</p>
+      <table class="tbl compact">
+        <thead><tr><th>Tema</th><th>Situación al 4/12/2026</th></tr></thead>
+        <tbody>
+          <tr><td>Modelo de cobro</td><td>Meta cobra por mensaje de plantilla entregado, según la categoría (marketing, utilidad, autenticación) y el país del destinatario.</td></tr>
+          <tr><td>Tarifa para Bolivia</td><td>Bolivia figura en la zona «Resto de América Latina». <b>Importe por confirmar</b> con la tabla vigente de Meta al activar la cuenta: en este documento se trata como <b>costo variable según consumo</b>.</td></tr>
+          <tr><td>Ventana de atención</td><td>Cuando el destinatario escribe al número, se abre una ventana de 24 horas; según la documentación de WhatsApp Business, los mensajes de servicio y de utilidad dentro de esa ventana no se cobran. Sujeto a confirmación con el proveedor elegido.</td></tr>
+          <tr><td>Plantillas</td><td>Los mensajes iniciados por la empresa requieren plantillas aprobadas por Meta.</td></tr>
+          <tr><td>Proveedores intermediarios</td><td>Ejemplos consultados: Twilio suma USD 0,005 por mensaje a la tarifa de Meta; 360dialog cobra una cuota mensual por número. Usar la Cloud API directa evita estos cargos.</td></tr>
+          <tr><td>Número comercial</td><td>Requiere un número verificado y una cuenta de Meta Business. La coexistencia con la app WhatsApp Business en el mismo número <b>está pendiente de verificación</b> para este caso.</td></tr>
+        </tbody>
+      </table>
+      <div class="three">
+        <div class="kpi-box"><small>Implementación</small><b>Incluida</b><span>Al personal: en los 5.000 Bs · a clientes: 800 Bs</span></div>
+        <div class="kpi-box"><small>Consumo de mensajes</small><b>Variable</b><span>Lo cobra Meta según la tarifa vigente</span></div>
+        <div class="kpi-box"><small>Proveedor intermediario</small><b>Opcional</b><span>Solo si se elige uno; cuota según proveedor</span></div>
+      </div>
+      <div class="sim" id="sim-wa">
+        <h3 class="h3"><span data-icon="calculator" data-size="18"></span>Simulador de consumo de WhatsApp</h3>
+        <div class="sim-grid no-print">
+          <label>Pedidos mensuales<input type="number" min="0" step="10" id="wa-orders" value="600"></label>
+          <label>Avisos al personal por pedido<input type="number" min="0" max="5" step="1" id="wa-staff" value="2"></label>
+          <label>Avisos al cliente por pedido<input type="number" min="0" max="8" step="1" id="wa-client" value="3"></label>
+          <label>Precio por mensaje (USD) <em>supuesto editable</em><input type="number" min="0" step="0.001" id="wa-price" value="0.01"></label>
+          <label>Tipo de cambio (Bs por USD)<input type="number" min="1" step="0.1" id="wa-fx" value="13"></label>
+          <label>Costo fijo del proveedor (USD/mes)<input type="number" min="0" step="1" id="wa-fixed" value="0"></label>
+        </div>
+        <p class="print-only print-params" id="wa-params"></p>
+        <div class="results" id="wa-results"></div>
+        <p class="mini">El precio por mensaje es un <b>supuesto para simular</b>, no una tarifa verificada: reemplácelo por la tarifa vigente de Meta o del proveedor. 1 USD = 13 Bs es una referencia presupuestaria, no el tipo de cambio oficial. Los avisos a clientes solo se cuentan si se contrata el módulo opcional.</p>
+      </div>
+    </section>
+
+    <!-- 7. PLANES -->
+    <section class="sheet" id="planes">
+      <header class="sec-head"><span class="sec-n">07</span><h2>Planes mensuales de alojamiento y soporte</h2></header>
+      <p>Para mantener la plataforma en la infraestructura administrada por AMICORNIOS se elige <b>uno</b> de estos planes. <b>El Plan Soporte Integral ya incluye el hosting: no se suman.</b></p>
+      <div class="split plans" role="radiogroup" aria-label="Plan mensual">
+        <label class="plan-card selectable" data-plan="hosting">
+          <input type="radio" name="plan" value="hosting" class="no-print">
+          <h3>Plan Hosting</h3><p class="price">300 Bs<small>/mes · aprox. USD 23,08</small></p>
+          <ul class="ticks"><li>Alojamiento web y backend</li><li>Base de datos</li><li>Certificado SSL</li><li>Copias diarias de la base de datos, retención de 7 días</li><li>Monitoreo de disponibilidad</li><li>Reinicio de servicios y restauración ante fallos de infraestructura</li><li>Configuración inicial del dominio</li><li>Actualizaciones críticas de la infraestructura</li></ul>
+          <p class="mini">Capacidad inicial propuesta: infraestructura compartida administrada, hasta 10 GB (aplicación, imágenes y base de datos) y 100 GB de transferencia mensual, a validar antes del contrato. No es ilimitado; si se supera, se amplía con una cotización adicional.</p>
+          <p class="mini"><b>No incluye:</b> cambios de diseño, nuevas funcionalidades, soporte operativo, capacitación recurrente, mantenimiento evolutivo, cambios de lógica, integraciones, carga de productos, gestión de promociones, costos de WhatsApp o PagosYA, dominio ni otros servicios externos.</p>
+          <span class="chosen print-only">Plan seleccionado</span>
+        </label>
+        <label class="plan-card selectable" data-plan="soporte">
+          <input type="radio" name="plan" value="soporte" class="no-print">
+          <span class="ribbon">Recomendado</span>
+          <h3>Plan Soporte Integral</h3><p class="price">1.000 Bs<small>/mes · aprox. USD 76,92 · hosting incluido</small></p>
+          <ul class="ticks"><li><b>Todo el Plan Hosting</b></li><li>Soporte técnico prioritario</li><li>Mantenimiento preventivo y correctivo</li><li>Actualizaciones de seguridad y dependencias</li><li>Monitoreo de errores, PagosYA, WhatsApp y correo</li><li>Corrección de incidencias y optimización básica</li><li>Asistencia técnica al personal</li><li>Hasta 5 horas mensuales de ajustes menores (no acumulables)</li><li>Revisión periódica, de copias y reporte mensual</li><li>Apoyo ante problemas con proveedores externos</li></ul>
+          <p class="mini">Ajustes menores: textos, ajustes visuales pequeños, banners, formularios existentes, etiquetas, configuraciones comerciales y mejoras pequeñas de usabilidad. No incluye nuevas funcionalidades, cambios estructurales ni rediseños. Sin soporte humano 24/7.</p>
+          <span class="chosen print-only">Plan seleccionado</span>
+        </label>
+      </div>
+      <table class="tbl compact cmp" id="tbl-plans">
+        <thead><tr><th>Característica</th><th>Hosting</th><th>Soporte Integral</th></tr></thead>
+        <tbody>
+          <tr><td>Precio mensual</td><td>300 Bs</td><td>1.000 Bs (incluye hosting)</td></tr>
+          <tr><td>Alojamiento web y backend</td><td>Sí</td><td>Sí</td></tr>
+          <tr><td>Base de datos</td><td>Sí</td><td>Sí</td></tr>
+          <tr><td>Certificado SSL</td><td>Sí</td><td>Sí</td></tr>
+          <tr><td>Copias de seguridad</td><td>Diarias, 7 días</td><td>Diarias, 7 días + revisión</td></tr>
+          <tr><td>Monitoreo</td><td>Disponibilidad</td><td>Disponibilidad, errores e integraciones</td></tr>
+          <tr><td>Seguridad</td><td>Actualizaciones críticas de infraestructura</td><td>+ actualizaciones de seguridad del sistema y dependencias</td></tr>
+          <tr><td>Soporte</td><td>Incidencias de infraestructura</td><td>Prioritario, lunes a viernes 09:00–18:00</td></tr>
+          <tr><td>Mantenimiento</td><td>—</td><td>Preventivo y correctivo</td></tr>
+          <tr><td>Ajustes menores</td><td>—</td><td>Hasta 5 h/mes</td></tr>
+          <tr><td>Asistencia al personal</td><td>—</td><td>Sí</td></tr>
+          <tr><td>Primera respuesta</td><td>—</td><td>Crítica 4 h hábiles · normal 1 día · mejora 2 días</td></tr>
+        </tbody>
+      </table>
+      <p class="mini">Horario de soporte: lunes a viernes de 09:00 a 18:00 (hora de Bolivia), excepto feriados. El tiempo de primera respuesta no equivale al tiempo de resolución.</p>
+    </section>
+
+    <!-- 8. SERVICIOS -->
+    <section class="sheet" id="servicios">
+      <header class="sec-head"><span class="sec-n">08</span><h2>Servicios adicionales y costos externos</h2></header>
+      <div class="grid-2">
+        <div>
+          <h3 class="h3">Tarifas de referencia de AMICORNIOS</h3>
+          <table class="tbl compact">
+            <thead><tr><th>Servicio</th><th class="num">Precio</th></tr></thead>
+            <tbody>
+              <tr><td>Hora adicional de desarrollo</td><td class="num">180 Bs</td></tr>
+              <tr><td>Hora de soporte técnico puntual</td><td class="num">150 Bs</td></tr>
+              <tr><td>Hora de diseño y ajustes visuales</td><td class="num">150 Bs</td></tr>
+              <tr><td>Capacitación adicional (hasta 2 h)</td><td class="num">300 Bs</td></tr>
+              <tr><td>Atención urgente fuera de horario</td><td class="num">300 Bs/hora</td></tr>
+              <tr><td>Configuración de dominio adicional</td><td class="num">150 Bs</td></tr>
+              <tr><td>Configuración de cuenta de correo adicional</td><td class="num">100 Bs</td></tr>
+              <tr><td>Migración a otro servidor</td><td class="num">Desde 500 Bs</td></tr>
+              <tr><td>Restauración por errores operativos del cliente</td><td class="num">Desde 200 Bs</td></tr>
+              <tr><td>Integración con servicio externo adicional</td><td class="num">Desde 600 Bs</td></tr>
+              <tr><td>Carga inicial de hasta 50 productos adicionales</td><td class="num">350 Bs</td></tr>
+              <tr><td>Diseño de banner promocional</td><td class="num">100 Bs</td></tr>
+              <tr><td>Reporte personalizado adicional</td><td class="num">Desde 300 Bs</td></tr>
+            </tbody>
+          </table>
+          <p class="mini">Tarifas referenciales. Las incidencias cubiertas por la garantía o por el plan contratado no se cobran. Las ampliaciones de infraestructura se cotizan según los recursos necesarios.</p>
+        </div>
+        <div>
+          <h3 class="h3">Servicios externos</h3>
+          <table class="tbl compact">
+            <thead><tr><th>Servicio</th><th class="num">Precio</th><th>Frecuencia</th></tr></thead>
+            <tbody>
+              <tr><td>Dominio .com</td><td class="num">≈ 250 Bs</td><td>Anual</td></tr>
+              <tr><td>Hosting</td><td class="num">300 Bs</td><td>Mensual</td></tr>
+              <tr><td>Soporte integral con hosting</td><td class="num">1.000 Bs</td><td>Mensual</td></tr>
+              <tr><td>Certificado SSL</td><td class="num">Incluido</td><td>—</td></tr>
+              <tr><td>Activación PagosYA</td><td class="num">49,90 Bs</td><td>Único, plan comisión</td></tr>
+              <tr><td>Comisión PagosYA</td><td class="num">1%</td><td>Según ventas</td></tr>
+              <tr><td>Plan fijo PagosYA</td><td class="num">≈ 250 Bs</td><td>Mensual, por confirmar</td></tr>
+              <tr><td>WhatsApp Business API</td><td class="num">Según consumo</td><td>Variable</td></tr>
+              <tr><td>Correo transaccional</td><td class="num">Según proveedor</td><td>Variable</td></tr>
+            </tbody>
+          </table>
+          <p class="mini">Referencia presupuestaria: 1 USD = 13 Bs. Las condiciones de PagosYA y WhatsApp dependen de cada proveedor y se confirmarán antes de la activación.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. MÓDULOS -->
+    <section class="sheet" id="modulos">
+      <header class="sec-head"><span class="sec-n">09</span><h2>Amplía tu plataforma</h2></header>
+      <p>Funcionalidades que MEMIN puede contratar ahora o en el futuro. Precios de implementación única; los costos recurrentes de terceros se indican aparte. <span class="no-print">Marque los que desee para recalcular la cotización o <a href="../prototipo/adicionales.html" target="_blank">vea las demostraciones interactivas</a>.</span></p>
+      <table class="tbl compact mods" id="tbl-mods">
+        <thead><tr><th class="no-print"><span class="sr-only">Agregar</span></th><th>Módulo</th><th>Qué permite</th><th>Costos recurrentes posibles</th><th class="num">Precio</th><th class="print-only">Elegido</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <p class="mini">Pedidos desde la mesa incluye el Menú QR por mesa: no se cobran ambos. La Tarjeta digital es una alternativa simplificada a MEMIN Rewards: si se eligen ambas, solo se considera Rewards. Los precios «desde» se confirman con el alcance definitivo.</p>
+    </section>
+
+    <!-- 10. SIMULADOR -->
+    <section class="sheet" id="simulador">
+      <header class="sec-head"><span class="sec-n">10</span><h2>Simulador de cotización</h2></header>
+      <div class="sim">
+        <div class="sim-grid no-print">
+          <label>Plan mensual<select id="q-plan"><option value="hosting">Plan Hosting · 300 Bs/mes</option><option value="soporte">Plan Soporte Integral · 1.000 Bs/mes (incluye hosting)</option></select></label>
+          <label>Plan de PagosYA<select id="q-py"><option value="comision">Comisión · activación 49,90 Bs + 1%</option><option value="fijo">Mensual fijo · ≈ 250 Bs/mes</option></select></label>
+          <label>Dominio .com (≈ 250 Bs/año)<select id="q-domain"><option value="1">Incluir dominio nuevo</option><option value="0">MEMIN ya tiene dominio</option></select></label>
+          <label>Ventas mensuales por QR (Bs)<input type="number" min="0" step="500" id="q-sales" value="20000"></label>
+          <label class="check-l"><input type="checkbox" id="q-wa"> Incluir consumo estimado de WhatsApp (del simulador de la sección 06)</label>
+        </div>
+        <p class="print-only print-params" id="q-params"></p>
+        <div class="q-mods" id="q-mods"></div>
+        <div class="buckets" id="q-buckets"></div>
+        <table class="tbl" id="q-table"><tbody></tbody></table>
+        <p class="mini">La inversión inicial total no es igual al primer desembolso: el desarrollo se paga en tres etapas (ver «Forma de pago»).</p>
+      </div>
+      <h3 class="h3">Escenarios de referencia</h3>
+      <p class="mini">Sin módulos opcionales ni consumo variable de WhatsApp. Incluyen desarrollo completo, dominio anual, primer mes del plan elegido y la activación de PagosYA o su primera mensualidad. Los escenarios con plan fijo no incluyen un posible costo de activación todavía no confirmado.</p>
+      <table class="tbl compact" id="tbl-scen"><thead><tr><th>Escenario</th><th class="num">Inversión inicial</th><th class="num">Costo mensual posterior</th></tr></thead><tbody></tbody></table>
+    </section>
+
+    <!-- 11. FORMA DE PAGO -->
+    <section class="sheet" id="pago">
+      <header class="sec-head"><span class="sec-n">11</span><h2>Forma de pago del desarrollo</h2></header>
+      <p>Pagos sobre el total de desarrollo <b data-bind="dev"></b><span data-bind="dev-note"></span>. El alojamiento y los servicios externos se pagan de forma independiente.</p>
+      <div class="milestones" id="milestones"></div>
+    </section>
+
+    <!-- 12. CRONOGRAMA -->
+    <section class="sheet" id="cronograma">
+      <header class="sec-head"><span class="sec-n">12</span><h2>Cronograma</h2></header>
+      <p>Tiempo estimado de desarrollo: <b>4 a 5 semanas</b> desde el pago inicial y la entrega de los recursos.</p>
+      <div class="gantt" role="table" aria-label="Diagrama de Gantt del proyecto">
+        <div class="g-row g-head" role="row"><span role="columnheader">Etapa</span><span role="columnheader">Sem. 1</span><span role="columnheader">Sem. 2</span><span role="columnheader">Sem. 3</span><span role="columnheader">Sem. 4</span><span role="columnheader">Sem. 5</span></div>
+        <div class="g-row" role="row"><span role="cell"><b>Planificación y diseño</b><small>Análisis, identidad visual, arquitectura</small></span><i class="bar c1" style="grid-column:2 / 3" role="cell"></i></div>
+        <div class="g-row" role="row"><span role="cell"><b>Tienda y checkout</b><small>Catálogo, productos, personalización, carrito</small></span><i class="bar c2" style="grid-column:3 / 4" role="cell"></i></div>
+        <div class="g-row" role="row"><span role="cell"><b>Panel administrativo</b><small>Sucursales, pedidos, promociones, clientes</small></span><i class="bar c3" style="grid-column:4 / 5" role="cell"></i></div>
+        <div class="g-row" role="row"><span role="cell"><b>Pagos y notificaciones</b><small>Pagos QR, WhatsApp al personal, correo, seguimiento</small></span><i class="bar c4" style="grid-column:5 / 6" role="cell"></i></div>
+        <div class="g-row" role="row"><span role="cell"><b>Pruebas y publicación</b><small>Seguridad, optimización, capacitación</small></span><i class="bar c5" style="grid-column:6 / 7" role="cell"></i></div>
+        <div class="g-row g-ms" role="row"><span role="cell"><b>Hitos de pago</b></span><em style="grid-column:2 / 3" role="cell">50% inicio</em><em style="grid-column:5 / 6" role="cell">30% versión funcional</em><em style="grid-column:6 / 7" role="cell">20% publicación</em></div>
+      </div>
+      <p class="mini">Los tiempos pueden variar según la entrega de información (fotografías, logotipos, catálogo y precios) y la aprobación de las cuentas de PagosYA, Meta y del proveedor de correo.</p>
+    </section>
+
+    <!-- 13. CONDICIONES -->
+    <section class="sheet" id="condiciones">
+      <header class="sec-head"><span class="sec-n">13</span><h2>Garantía y condiciones comerciales</h2></header>
+      <div class="grid-2">
+        <ul class="ticks">
+          <li>Garantía de <b>30 días calendario</b> después de la publicación definitiva.</li>
+          <li>Corrección de errores atribuibles a las funcionalidades contratadas.</li>
+          <li>Capacitación inicial para el personal y despliegue inicial.</li>
+          <li>Diseño adaptable a celulares, tablets y computadoras.</li>
+          <li>Entrega de accesos administrativos.</li>
+          <li>MEMIN conserva la propiedad de sus datos comerciales.</li>
+          <li>La titularidad del código fuente y las condiciones de entrega se acordarán expresamente en el contrato definitivo.</li>
+        </ul>
+        <ul class="ticks muted-ticks">
+          <li>Servicios externos pagados por separado y sujetos a sus propias políticas.</li>
+          <li>Nuevas funcionalidades cotizadas por separado.</li>
+          <li>MEMIN proporciona fotografías, logotipos, catálogo, precios e información comercial.</li>
+          <li>El plazo comienza con el pago inicial y la entrega de los recursos necesarios.</li>
+          <li>La garantía no cubre modificaciones de terceros, uso indebido ni cambios externos de APIs.</li>
+          <li>Los precios de servicios recurrentes podrán revisarse ante incrementos de infraestructura, proveedores o tipo de cambio, con comunicación previa y sin cambios retroactivos sobre servicios ya pagados.</li>
+          <li>No se ofrece disponibilidad absoluta ni soporte ilimitado.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 14. ARQUITECTURA -->
+    <section class="sheet" id="arquitectura">
+      <header class="sec-head"><span class="sec-n">14</span><h2>Arquitectura del sistema definitivo</h2></header>
+      <p>El prototipo de esta propuesta usa HTML, CSS y JavaScript con datos en el navegador. El sistema en producción se construirá con:</p>
+      <div class="arch">
+        <div class="arch-col"><h4>Interfaz</h4><span>Next.js</span><span>Tailwind CSS</span><span>PWA</span></div>
+        <div class="arch-col"><h4>Servidor</h4><span>NestJS</span><span>Prisma ORM</span><span>WebSockets</span><span>Colas de notificaciones</span></div>
+        <div class="arch-col"><h4>Datos</h4><span>PostgreSQL</span><span>Almacenamiento compatible con S3</span><span>Copias de seguridad</span></div>
+        <div class="arch-col"><h4>Integraciones</h4><span>API PagosYA</span><span>WhatsApp Business Cloud API</span><span>SMTP o correo transaccional</span></div>
+        <div class="arch-col"><h4>Infraestructura</h4><span>Docker</span><span>Coolify</span><span>SSL y monitoreo</span></div>
+      </div>
+      <h3 class="h3">Seguridad y confiabilidad</h3>
+      <ul class="cols3 ticks"><li>Autenticación segura</li><li>Roles y permisos</li><li>Precios validados en el servidor</li><li>Validación de pagos</li><li>Verificación de firma de webhooks</li><li>Idempotencia</li><li>Prevención de pedidos duplicados</li><li>Reintentos de notificaciones</li><li>Registro de errores</li><li>Credenciales protegidas</li><li>Copias de seguridad y monitoreo</li><li>Protección de datos personales</li></ul>
+    </section>
+
+    <!-- 15. PENDIENTES Y ACEPTACIÓN -->
+    <section class="sheet" id="aceptacion">
+      <header class="sec-head"><span class="sec-n">15</span><h2>Pendientes de confirmación y aceptación</h2></header>
+      <ul class="ticks muted-ticks">
+        <li>Monto de activación (49,90 Bs), comisión del 1% y ausencia de permanencia del plan por comisión de PagosYA para la modalidad Embedded.</li>
+        <li>Plan mensual fijo de PagosYA aplicable a la integración Embedded (publicado: 349 Bs/mes) y su activación.</li>
+        <li>Tarifa vigente de Meta para mensajes de utilidad en Bolivia y elección de la Cloud API directa o de un proveedor intermediario.</li>
+        <li>Uso del número comercial actual de MEMIN y coexistencia con la app WhatsApp Business.</li>
+        <li>Proveedor de correo transaccional y acceso al dominio para SPF, DKIM y DMARC.</li>
+        <li>Capacidades del Plan Hosting (10 GB y 100 GB de transferencia) según la infraestructura disponible.</li>
+        <li>Logotipos, fotografías, catálogo, precios, sucursales y horarios oficiales de MEMIN.</li>
+      </ul>
+      <div class="summary-final" id="final-summary"></div>
+      <div class="signs">
+        <div><span></span><b>Por MEMIN</b><small>Nombre, firma y fecha</small></div>
+        <div><span></span><b>Por AMICORNIOS</b><small>Nombre, firma y fecha</small></div>
+      </div>
+      <p class="mini center">AMICORNIOS · soft.amicornios.com · Cotización COT-MEM-001 · Válida hasta el 19 de diciembre de 2026</p>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="../recursos/iconos/icons.js"></script>
+  <script src="../recursos/js/precios.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

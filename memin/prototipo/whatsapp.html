@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WhatsApp simulado · MEMIN Online</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#1F2350">
+  <link rel="icon" href="../recursos/logos/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/sim.css">
+</head>
+<body class="sim wa">
+  <div class="sim-banner" role="note"><span data-icon="triangle-alert" data-size="16"></span><span>Simulación: aquí se ve cómo llegarían los mensajes. No se envía ningún WhatsApp real.</span><span class="spacer"></span><a href="admin.html#/notificaciones">Configurar notificaciones</a><a href="pedidos.html">Panel operativo</a><a href="../index.html">Presentación</a></div>
+  <div class="sim-app" id="app">
+    <aside class="sim-side">
+      <div class="sim-side-head">
+        <h1><span data-icon="brand-whatsapp" data-size="22"></span>Chats</h1>
+        <label class="sr-only" for="q">Buscar chat</label>
+        <input class="input" id="q" type="search" placeholder="Buscar por nombre o número de pedido" autocomplete="off">
+      </div>
+      <nav class="sim-list" id="list" aria-label="Conversaciones"></nav>
+    </aside>
+    <section class="sim-main" id="main" aria-live="polite"></section>
+  </div>
+  <script src="../recursos/iconos/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/notificaciones.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/whatsapp.js"></script>
+</body>
+</html>

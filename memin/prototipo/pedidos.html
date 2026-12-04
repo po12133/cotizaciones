@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel operativo de pedidos · MEMIN</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#14173A">
+  <link rel="icon" href="../recursos/logos/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="ops">
+  <div class="demo-bar"><span data-icon="info" data-size="14"></span><span>Panel operativo de demostración. Los cambios se sincronizan con el panel administrativo, el seguimiento y los simuladores abiertos en otras pestañas.</span><a href="admin.html">Panel administrativo</a><a href="../index.html">Presentación</a></div>
+  <header class="ops-top">
+    <h1><img src="../recursos/logos/memin-isotipo.svg" alt="" width="34" height="34">Pedidos</h1>
+    <span class="clock" id="clock" aria-label="Hora actual"></span>
+    <span class="spacer"></span>
+    <label class="sr-only" for="ops-branch">Sucursal</label>
+    <select class="select" id="ops-branch"></select>
+    <button class="btn sm secondary sound-off" id="sound" aria-pressed="false"><span data-icon="volume-x" data-size="16"></span>Activar sonido</button>
+    <button class="btn sm secondary" id="fs"><span data-icon="maximize" data-size="16"></span>Pantalla completa</button>
+  </header>
+  <main class="board" id="board" aria-live="polite"></main>
+  <script src="../recursos/iconos/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/notificaciones.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/comanda.js"></script>
+  <script src="js/pedidos.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" role="img" aria-label="MEMIN (logotipo provisional)">
+  <title>MEMIN — logotipo provisional, reemplazar por el oficial</title>
+  <g transform="translate(8 8)">
+    <path d="M22 34h60l-7 68a8 8 0 0 1-8 7H37a8 8 0 0 1-8-7z" fill="#EED7E9" stroke="#F5F1DB" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M18 34c0-18 14-28 34-28s34 10 34 28z" fill="#fff" stroke="#F5F1DB" stroke-width="5"/>
+    <circle cx="40" cy="64" r="6" fill="#F5F1DB"/><circle cx="64" cy="64" r="6" fill="#F5F1DB"/>
+    <path d="M44 82c6 5 12 5 18 0" fill="none" stroke="#F5F1DB" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="44" cy="98" r="4" fill="#F5F1DB"/><circle cx="56" cy="100" r="4" fill="#F5F1DB"/><circle cx="66" cy="97" r="4" fill="#F5F1DB"/>
+    <path d="M38 8L30-2M66 8l8-10" stroke="#F5F1DB" stroke-width="4" stroke-linecap="round"/><circle cx="29" cy="-3" r="4" fill="#F5F1DB"/><circle cx="75" cy="-3" r="4" fill="#F5F1DB"/>
+  </g>
+  <text x="118" y="84" font-family="Fredoka, 'Arial Rounded MT Bold', Arial, sans-serif" font-weight="700" font-size="66" fill="#F5F1DB" letter-spacing="1">memin</text>
+</svg>

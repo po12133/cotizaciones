@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img">
+  <rect width="600" height="600" fill="#F5F1DB"/>
+  <path d="M316 66c128 10 216 104 208 230-8 140-96 236-226 238C166 536 72 438 76 300 80 160 186 56 316 66z" fill="#F3DFC6"/>
+  <ellipse cx="300" cy="440" rx="200" ry="34" fill="#fff" stroke="#23285F" stroke-width="6"/>
+  <circle cx="300" cy="320" r="140" fill="#E9B872" stroke="#23285F" stroke-width="6"/>
+  <path d="M300 320m-10 0a10 10 0 1 1 20 0 30 30 0 1 1-60 0 50 50 0 1 1 100 0 70 70 0 1 1-140 0 90 90 0 1 1 180 0 110 110 0 1 1-220 0" fill="none" stroke="#9B5B2A" stroke-width="14" stroke-linecap="round"/>
+  <path d="M196 260c40 20 70-12 100 6s70-10 110 8" fill="none" stroke="#FFF8EC" stroke-width="12" stroke-linecap="round"/>
+  <text x="300" y="584" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-size="13" font-weight="700" fill="#23285F" opacity=".38" letter-spacing="2">IMAGEN PROVISIONAL</text>
+</svg>

@@ -12,3 +12,6 @@ modaflow/.dockerignore
 modaflow/package.json
 modaflow/package-lock.json
 fedapabeni/herramientas
+memin/interno
+memin/herramientas
+memin/README.md

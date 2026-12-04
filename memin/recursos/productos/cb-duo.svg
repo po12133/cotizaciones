@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img">
+  <rect width="600" height="600" fill="#F5F1DB"/>
+  <path d="M300 70c112 0 214 70 222 190 9 132-76 262-214 270C162 538 70 452 66 318 62 182 176 70 300 70z" fill="#DADCEF"/>
+  <g transform="translate(165 130) scale(1)">
+    <path d="M0 60h120l-12 180a14 14 0 0 1-14 13H26a14 14 0 0 1-14-13z" fill="#FBE08A" stroke="#23285F" stroke-width="5"/>
+    <path d="M6 150c20-8 40 6 60-1s40-8 54 0l-10 88a14 14 0 0 1-14 13H26a14 14 0 0 1-14-13z" fill="#F6B93B"/>
+    <circle cx="36" cy="225" r="8" fill="#3B2418"/><circle cx="60" cy="230" r="8" fill="#3B2418"/><circle cx="84" cy="225" r="8" fill="#3B2418"/>
+    <path d="M2 60c0-34 26-54 58-54s58 20 58 54z" fill="#fff" opacity=".8" stroke="#23285F" stroke-width="5"/>
+    <rect x="68" y="-40" width="14" height="110" rx="5" fill="#3D4498" transform="rotate(10 75 15)"/>
+  </g><g transform="translate(315 130) scale(1)">
+    <path d="M0 60h120l-12 180a14 14 0 0 1-14 13H26a14 14 0 0 1-14-13z" fill="#F9C6D3" stroke="#23285F" stroke-width="5"/>
+    <path d="M6 150c20-8 40 6 60-1s40-8 54 0l-10 88a14 14 0 0 1-14 13H26a14 14 0 0 1-14-13z" fill="#F28BA8"/>
+    <circle cx="36" cy="225" r="8" fill="#3B2418"/><circle cx="60" cy="230" r="8" fill="#3B2418"/><circle cx="84" cy="225" r="8" fill="#3B2418"/>
+    <path d="M2 60c0-34 26-54 58-54s58 20 58 54z" fill="#fff" opacity=".8" stroke="#23285F" stroke-width="5"/>
+    <rect x="68" y="-40" width="14" height="110" rx="5" fill="#3D4498" transform="rotate(10 75 15)"/>
+  </g>
+  <circle cx="450" cy="440" r="64" fill="#E9B872" stroke="#23285F" stroke-width="6"/><path d="M450 440m-8 0a8 8 0 1 1 16 0 24 24 0 1 1-48 0 40 40 0 1 1 80 0" fill="none" stroke="#5A3420" stroke-width="10"/>
+  <text x="300" y="584" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-size="13" font-weight="700" fill="#23285F" opacity=".38" letter-spacing="2">IMAGEN PROVISIONAL</text>
+</svg>
