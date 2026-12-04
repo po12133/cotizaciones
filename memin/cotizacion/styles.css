@@ -1,4 +1,4 @@
-/* COT-MEM-001 — identidad corporativa de AMICORNIOS, distinta del estilo juvenil de la tienda.
+/* COT-MEM-001 — identidad corporativa de Amicornios Soft, distinta del estilo juvenil de la tienda.
    Pantalla: hojas tamaño carta apiladas. Impresión: carta vertical, encabezado y numeración por @page. */
 @font-face { font-family: 'Fraunces'; src: url('../recursos/fuentes/Fraunces-normal.woff2') format('woff2'); font-weight: 300 900; font-display: swap; }
 @font-face { font-family: 'Inter'; src: url('../recursos/fuentes/Inter-normal.woff2') format('woff2'); font-weight: 300 800; font-display: swap; }
@@ -236,7 +236,7 @@ ul.muted-ticks li::before { background: #9CA3AF; }
 @page {
   size: letter portrait;
   margin: 16mm 15mm 16mm;
-  @top-left { content: "AMICORNIOS · MEMIN ONLINE"; font: 600 8pt Inter, Arial, sans-serif; color: #6B7280; }
+  @top-left { content: "Amicornios Soft · MEMIN ONLINE"; font: 600 8pt Inter, Arial, sans-serif; color: #6B7280; }
   @top-right { content: "COT-MEM-001"; font: 600 8pt Inter, Arial, sans-serif; color: #6B7280; }
   @bottom-left { content: "Propuesta válida hasta el 19/12/2026"; font: 400 7.5pt Inter, Arial, sans-serif; color: #9CA3AF; }
   @bottom-right { content: "Página " counter(page) " de " counter(pages); font: 600 8pt Inter, Arial, sans-serif; color: #6B7280; }

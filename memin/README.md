@@ -1,6 +1,6 @@
 # MEMIN ONLINE: propuesta comercial y prototipo interactivo
 
-Proyecto de **AMICORNIOS** para **MEMIN** (bubble tea, Oruro, Bolivia). Tiene tres partes:
+Proyecto de **Amicornios Soft** para **MEMIN** (bubble tea, Oruro, Bolivia). Tiene tres partes:
 
 - Una presentación para la reunión comercial.
 - La cotización interactiva **COT-MEM-001**, que se puede imprimir o guardar en PDF.
@@ -128,6 +128,7 @@ Las notificaciones también tienen plantillas con variables, historial, simulaci
 - PagosYA: comparativa, gráfico, punto de equilibrio y simulador.
 - Simulador de consumo de WhatsApp en USD y Bs.
 - Planes Hosting y Soporte Integral: selectores y comparativa. **Nunca se suman.**
+- Garantía de **3 meses** tras la publicación con hosting y soporte incluidos: la inversión inicial no lleva mensualidad del plan, que se cobra desde el mes 4 (`WARRANTY_MONTHS` en `precios.js`).
 - 18 módulos con selección y prevención de doble cobro.
 - Simulador con escenarios y forma de pago 50/30/20 recalculada.
 - Gantt, condiciones, arquitectura y firma.
@@ -136,7 +137,7 @@ Las notificaciones también tienen plantillas con variables, historial, simulaci
 ## Pruebas
 
 ```bash
-node tests/precios.test.js                          # 14 pruebas del motor de precios (sin navegador)
+node tests/precios.test.js                          # 15 pruebas del motor de precios (sin navegador)
 node --experimental-websocket tests/flows.js        # 16 flujos de punta a punta en Chrome headless
 node --experimental-websocket tests/smoke.js        # 28 rutas × escritorio y móvil: errores, desbordes y enlaces
 ```
@@ -147,11 +148,11 @@ Las pruebas de navegador usan Chrome por CDP, sin Playwright (`tests/lib-cdp.js`
 
 | Prueba | Cubre |
 |---|---|
-| `precios.test.js` | 5.000 Bs exactos en 13 partidas. WhatsApp al personal y correo incluidos. WhatsApp a clientes fuera de la base. Los 4 escenarios (5.599,90 / 5.800 / 6.299,90 / 6.500 y sus mensualidades). Soporte de 1.000 Bs sin sumar los 300 de hosting. Mesa con Menú QR y Rewards con Tarjeta sin doble cobro. Pagos 50/30/20. Equilibrio en 25.000 Bs. Simuladores. |
+| `precios.test.js` | 5.000 Bs exactos en 13 partidas. WhatsApp al personal y correo incluidos. WhatsApp a clientes fuera de la base. Los 4 escenarios (5.299,90 / 5.500 / 5.299,90 / 5.500 y sus mensualidades). Garantía de 3 meses sin mensualidad del plan. Soporte de 1.000 Bs sin sumar los 300 de hosting. Mesa con Menú QR y Rewards con Tarjeta sin doble cobro. Pagos 50/30/20. Equilibrio en 25.000 Bs. Simuladores. |
 | `flows.js` | Búsqueda y filtros. Personalización y precio. Validación de opciones. Cupones. Checkout. Pago con doble clic sin duplicar. Notificaciones incluidas y ausencia de WhatsApp a clientes sin el módulo. Panel operativo con sincronización en vivo del seguimiento (iframe). Simuladores. Activación del módulo opcional y consentimiento. CRUD de productos. CSV. Reportes. Cotización y planes. Selección de módulos compartida. Simuladores económicos. Impresión a PDF (deja `tests/salida/COT-MEM-001.pdf`). |
 | `smoke.js` | Sin errores de consola, sin desborde horizontal y sin enlaces internos rotos. Verifica además que el análisis interno no esté enlazado. |
 
-Resultado de la última ejecución (4/12/2026): **14/14, 16/16 y 56/56 cargas sin errores**. El PDF tiene 16 páginas.
+Resultado de la última ejecución (4/12/2026): **15/15, 16/16 y 56/56 cargas sin errores**. El PDF tiene 16 páginas.
 
 ## Despliegue
 
@@ -180,4 +181,4 @@ Se publica con el sitio de `cotizaciones/` (Dockerfile con nginx, en Coolify). `
 6. **Recursos oficiales de MEMIN:** logotipo, fotografías, catálogo, precios, sucursales y horarios.
 
    Se verificó en Instagram: Oruro, «Más que bubble tea», perlas explosivas. No se pudieron verificar sus sucursales ni precios.
-7. **Logotipo oficial de AMICORNIOS:** no se encontró y se usa una marca tipográfica provisional.
+7. **Logotipo oficial de Amicornios Soft:** no se encontró y se usa una marca tipográfica provisional.

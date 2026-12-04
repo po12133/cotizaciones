@@ -1,5 +1,5 @@
 /* MEMIN ONLINE — motor de precios compartido por la cotización, la página de módulos opcionales y las pruebas (node).
-   Todos los importes en bolivianos (Bs). Fuente: propuesta comercial de AMICORNIOS (COT-MEM-001). */
+   Todos los importes en bolivianos (Bs). Fuente: propuesta comercial de Amicornios Soft (COT-MEM-001). */
 (function (root, factory) {
   var api = factory();
   if (typeof module === 'object' && module.exports) module.exports = api;

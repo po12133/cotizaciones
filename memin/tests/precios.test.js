@@ -28,7 +28,8 @@ t('WhatsApp a clientes NO está incluido en los 5.000 Bs (es opcional, 800 Bs)',
 });
 
 t('los cuatro escenarios de referencia coinciden con la propuesta', () => {
-  const exp = { 'h-c': [5599.90, '300 Bs + 1%'], 'h-f': [5800, '550 Bs'], 's-c': [6299.90, '1.000 Bs + 1%'], 's-f': [6500, '1.250 Bs'] };
+  // Sin mensualidad del plan: los 3 meses de garantía incluyen hosting y soporte.
+  const exp = { 'h-c': [5299.90, '300 Bs + 1%'], 'h-f': [5500, '550 Bs'], 's-c': [5299.90, '1.000 Bs + 1%'], 's-f': [5500, '1.250 Bs'] };
   P.SCENARIOS.forEach((s) => {
     const q = P.quote({ plan: s.plan, pagosya: s.pagosya, domain: true });
     assert.strictEqual(q.initial, exp[s.id][0], s.label);
@@ -107,11 +108,20 @@ t('mensualidades: fijas, variables y primer año', () => {
   const q = P.quote({ plan: 'hosting', pagosya: 'comision', monthlySales: 20000 });
   assert.strictEqual(q.commission, 200);
   assert.strictEqual(q.monthlyVariable, 200);
-  assert.strictEqual(q.firstYear, 5000 + 49.9 + 250 + 12 * 300 + 12 * 200);
+  assert.strictEqual(q.firstYear, 5000 + 49.9 + 250 + 9 * 300 + 12 * 200);
   const f = P.quote({ plan: 'soporte', pagosya: 'fijo', monthlySales: 20000, domain: false });
   assert.strictEqual(f.commission, 0);
   assert.strictEqual(f.annual, 0);
-  assert.strictEqual(f.initial, 5000 + 1000 + 250);
+  assert.strictEqual(f.initial, 5000 + 250);
+  assert.strictEqual(f.firstYear, 5000 + 9 * 1000 + 12 * 250);
+});
+
+t('garantía de 3 meses con hosting y soporte incluidos: el plan se cobra desde el mes 4', () => {
+  assert.strictEqual(P.WARRANTY_MONTHS, 3);
+  const h = P.quote({ plan: 'hosting', pagosya: 'comision', domain: false });
+  assert.strictEqual(h.initial, 5000 + 49.9, 'la inversión inicial no lleva mensualidad del plan');
+  assert.strictEqual(h.billedPlanMonths, 9);
+  assert.strictEqual(P.quote({ plan: 'soporte', pagosya: 'comision', domain: false }).initial, h.initial);
 });
 
 t('formato de importes en bolivianos', () => {

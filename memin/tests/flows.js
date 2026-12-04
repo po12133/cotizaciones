@@ -201,17 +201,18 @@ function noErrors(where) { const errs = b.errors.filter((e) => !/favicon/.test(e
       await ev("localStorage.removeItem('memin:quote'); true");
       await b.goto(BASE + 'cotizacion/index.html', 900);
       let q = await ev('MEMIN_QUOTE.current()');
-      assert.strictEqual(q.dev, 5000); assert.strictEqual(q.initial, 5599.9);
+      assert.strictEqual(q.dev, 5000); assert.strictEqual(q.initial, 5299.9); assert.strictEqual(q.warrantyMonths, 3);
       assert.ok(!q.modules.some((m) => m.id === 'wa-clientes'));
       assert.ok(/WhatsApp al personal y correo/.test(await ev("document.querySelector('#tbl-base').textContent")), 'la partida incluida no aparece');
       await ev("(()=>{const r=document.querySelector('input[name=plan][value=soporte]'); r.click(); return true})()"); await sleep(200);
       q = await ev('MEMIN_QUOTE.current()');
       assert.strictEqual(q.monthlyFixed, 1000, 'el soporte integral debe ser 1.000 Bs (hosting incluido)');
-      assert.strictEqual(q.initial, 6299.9);
+      assert.strictEqual(q.initial, 5299.9, 'la garantía de 3 meses cubre hosting y soporte: sin mensualidad inicial');
+      assert.ok(/desde el mes 4/.test(await ev("document.querySelector('#q-table').textContent")));
       assert.ok(!/1\.300 Bs/.test(await ev("document.querySelector('#q-table').textContent")));
       await ev("(()=>{const s=document.querySelector('#q-py'); s.value='fijo'; s.dispatchEvent(new Event('change',{bubbles:true})); return true})()"); await sleep(150);
       q = await ev('MEMIN_QUOTE.current()');
-      assert.strictEqual(q.monthlyFixed, 1250); assert.strictEqual(q.initial, 6500);
+      assert.strictEqual(q.monthlyFixed, 1250); assert.strictEqual(q.initial, 5500);
       noErrors('cotización');
     });
 

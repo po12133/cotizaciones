@@ -81,7 +81,7 @@
         return '<a class="nav" href="#/' + n[0] + '" data-nav="' + n[0] + '">' + icon(n[2], { size: 18 }) + esc(n[1]) + (n[0] === 'pedidos' && newCount ? '<span class="count">' + newCount + '</span>' : '') + '</a>';
       }).join('') +
       '<div class="sep">Accesos</div><a class="nav" href="pedidos.html" target="_blank">' + icon('square-kanban', { size: 18 }) + 'Panel operativo</a><a class="nav" href="whatsapp.html" target="_blank">' + icon('brand-whatsapp', { size: 18 }) + 'WhatsApp simulado</a><a class="nav" href="correo.html" target="_blank">' + icon('mail', { size: 18 }) + 'Correo simulado</a>' +
-      '<div class="side-foot">Sesión: <b>' + esc(u.name) + '</b><br>' + esc(S.ROLES[u.role].label) + (u.branchId ? ' · ' + esc(A.branchName(u.branchId)) : '') + '<br>Desarrollado por AMICORNIOS</div>';
+      '<div class="side-foot">Sesión: <b>' + esc(u.name) + '</b><br>' + esc(S.ROLES[u.role].label) + (u.branchId ? ' · ' + esc(A.branchName(u.branchId)) : '') + '<br>Desarrollado por Amicornios Soft</div>';
     ui.$('#role').innerHTML = S.db.users.filter(function (x) { return x.active; }).map(function (x) { return '<option value="' + x.id + '"' + (x.id === u.id ? ' selected' : '') + '>' + esc(x.name) + ' · ' + esc(S.ROLES[x.role].label) + '</option>'; }).join('');
     var bf = ui.$('#branch-filter');
     bf.innerHTML = '<option value="">Todas las sucursales</option>' + S.db.branches.map(function (b) { return '<option value="' + b.id + '"' + (A.branchFilter() === b.id ? ' selected' : '') + '>' + esc(b.name) + '</option>'; }).join('');

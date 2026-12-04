@@ -139,7 +139,7 @@
       '<div><h4>Pide</h4><a href="menu.html">Menú completo</a><a href="promociones.html">Promociones y combos</a><a href="seguimiento.html">Seguir mi pedido</a><a href="sucursales.html">Sucursales y horarios</a></div>' +
       '<div><h4>Ayuda</h4><a href="index.html#faq">Preguntas frecuentes</a><a href="legal.html#compras">Políticas de compra</a><a href="legal.html#privacidad">Política de privacidad</a><a href="legal.html#terminos">Términos y condiciones</a></div>' +
       '<div><h4>Contacto</h4><p class="small">WhatsApp ' + esc(s.whatsapp) + '<br>' + esc(s.email) + '<br>' + esc(s.city) + '</p><p class="tiny muted-l">Correo y direcciones de demostración.</p></div>' +
-      '</div><div class="wrap foot-bottom"><span>© ' + new Date().getFullYear() + ' MEMIN · Prototipo de MEMIN Online</span><span>Desarrollado por <a href="https://soft.amicornios.com" target="_blank" rel="noopener">AMICORNIOS</a></span></div></footer>';
+      '</div><div class="wrap foot-bottom"><span>© ' + new Date().getFullYear() + ' MEMIN · Prototipo de MEMIN Online</span><span>Desarrollado por <a href="https://soft.amicornios.com" target="_blank" rel="noopener">Amicornios Soft</a></span></div></footer>';
   }
   function waModal() {
     var s = S.db.settings;

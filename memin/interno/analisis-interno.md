@@ -1,6 +1,6 @@
 # MEMIN ONLINE: análisis interno de rentabilidad
 
-**Uso exclusivo de AMICORNIOS. No enlazar desde la presentación ni publicarlo con el prototipo.**
+**Uso exclusivo de Amicornios Soft. No enlazar desde la presentación ni publicarlo con el prototipo.**
 
 La carpeta `memin/interno/` está excluida del despliegue en `cotizaciones/.dockerignore`.
 
@@ -33,7 +33,7 @@ La carpeta `memin/interno/` está excluida del despliegue en `cotizaciones/.dock
 
 ### Conversión de referencia
 
-- Infraestructura compartida típica de AMICORNIOS:
+- Infraestructura compartida típica de Amicornios Soft:
   - Desglose: CX23 €5,99 + backups ≈ €1,20 + Storage Box €3,20 ≈ **€10,39/mes**.
   - Equivale a unos **$11,2**, es decir, unos **146 Bs/mes por servidor**, y se reparte entre todos los clientes alojados en él.
 - Servidor dedicado solo para MEMIN (la misma configuración): unos 146 Bs/mes.
@@ -97,7 +97,7 @@ Más de 8 horas al mes no es rentable. Hay que controlarlo así:
 
 ## 4. WhatsApp: riesgo de costos
 
-- El consumo de mensajes lo **paga MEMIN** y no está incluido en la cuota. Conviene que la cuenta de Meta quede a nombre de MEMIN, con su propio método de pago, para que AMICORNIOS no adelante costos variables.
+- El consumo de mensajes lo **paga MEMIN** y no está incluido en la cuota. Conviene que la cuenta de Meta quede a nombre de MEMIN, con su propio método de pago, para que Amicornios Soft no adelante costos variables.
 - Las tarifas de Meta para la región «Resto de América Latina» (vigentes desde el 1/10/2026) **no se verificaron en importe**. Hay que confirmarlas antes de dar cifras.
 - Los mensajes de utilidad enviados dentro de la ventana de atención de 24 h no se cobran, según la documentación de WhatsApp Business. Twilio indica otra cosa para su plataforma.
   - Si el personal escribe una vez al día al número comercial, sus avisos quedarían dentro de la ventana.
@@ -156,6 +156,11 @@ Las horas son estimaciones internas y suponen reutilizar componentes de proyecto
 5. **Soporte informal:** mensajes de WhatsApp fuera de horario pidiendo cambios. Hay que canalizarlos y facturar la urgencia a 300 Bs/h.
 6. **Tipo de cambio:** los costos de los proveedores están en USD o EUR y la cuota en Bs. Por eso la propuesta incluye una cláusula de revisión con aviso previo.
 7. **Cambios de API de terceros:** PagosYA o Meta pueden cambiar sus APIs. La garantía los excluye, y el Plan Integral los cubre solo como «apoyo».
+8. **Garantía de 3 meses con hosting y soporte incluidos:**
+   - Son 3 meses de infraestructura (≈90–180 Bs atribuibles) y de soporte sin cobro, justo en el periodo de más consultas: la puesta en marcha.
+   - Deja de ingresar el equivalente a 900 Bs (Hosting) o 3.000 Bs (Integral) del primer trimestre. El primer año factura 9 mensualidades, no 12.
+   - Conviene acotar por contrato el soporte de garantía: corrección de errores, incidencias de infraestructura y dudas de uso, en el horario de soporte. Los ajustes menores y los cambios nuevos se cotizan o pasan al plan desde el mes 4.
+   - Pedir en el contrato que MEMIN elija el plan antes de terminar la garantía, para que el cobro del mes 4 no quede en el aire.
 
 ## 7. Escenarios de crecimiento
 
