@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{plataforma} · Propuesta para {empresa}</title>
+<meta name="description" content="Propuesta comercial modular: página web, plataforma interna de gestión y portal privado del cliente para fabricantes de muebles a medida.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/cotizacion.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="booting page-home">
+<header class="propnav">
+  <div class="wrap">
+    <a class="brand-pair" data-keep="index.html" aria-label="Inicio de la propuesta">
+      <img class="logo" data-cfg-src="empresa.logo" alt="Logotipo de la empresa cliente" width="180" height="40">
+    </a>
+    <nav aria-label="Propuesta">
+      <a data-keep="index.html" aria-current="page">Inicio</a>
+      <a data-keep="cotizacion.html">Cotización</a>
+      <a data-keep="prototipo.html">Prototipo</a>
+    </nav>
+    <div id="company"></div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker" id="hero-kicker">Propuesta comercial</span>
+        <h1 id="hero-title">Plataforma integral para muebles a medida</h1>
+        <p class="lead" id="hero-lead"></p>
+        <div class="row" style="margin-top:24px">
+          <a class="btn primary lg" data-keep="cotizacion.html"><i data-icon="receipt"></i>Ver la cotización</a>
+          <a class="btn lg" data-keep="prototipo.html"><i data-icon="play"></i>Explorar el prototipo</a>
+        </div>
+        <div class="brand-pair proposer">
+          <span class="muted small">Propuesta preparada por</span>
+          <img class="logo sm" data-cfg-src="proveedor.logo" alt="Amicornios Soft" width="150" height="34">
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="assets/images/hero-oficina.webp" alt="Render ilustrativo de una oficina corporativa con mostrador de recepción, escritorio ejecutivo y sala de reuniones" width="1600" height="1000">
+        <figcaption><span class="demo-tag">Render ilustrativo</span> Generado con los modelos 3D de la demostración. No es un proyecto real de la empresa.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap price-strip" id="price-strip"></div>
+  </section>
+
+  <section class="section">
+    <div class="wrap two-col">
+      <div>
+        <span class="kicker">Resumen ejecutivo</span>
+        <h2>Una sola plataforma, del primer contacto a la garantía</h2>
+      </div>
+      <div id="summary" class="prose"></div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <span class="kicker">Tres espacios conectados</span>
+      <h2 class="section-title">Lo que verá cada persona</h2>
+      <div class="grid g3 spaces" id="spaces"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <span class="kicker">Beneficios principales</span>
+      <h2 class="section-title">Oportunidades que la plataforma ayuda a aprovechar</h2>
+      <div class="grid g3 benefits" id="benefits"></div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <span class="kicker">Crecimiento por etapas</span>
+      <h2 class="section-title">Empiece con la página web y amplíe cuando lo necesite</h2>
+      <p class="lead">No hace falta contratar un núcleo inicial. Cada módulo se agrega sobre lo que ya funciona; las dependencias técnicas se incorporan solas y el precio siempre se calcula desde los módulos elegidos.</p>
+      <ol class="ladder" id="ladder"></ol>
+    </div>
+  </section>
+
+  <section class="section cta">
+    <div class="wrap row between">
+      <div>
+        <h2>Arme su propia combinación de módulos</h2>
+        <p class="muted">El cotizador calcula el total, el hosting, la forma de pago y el cronograma en tiempo real.</p>
+      </div>
+      <div class="row">
+        <a class="btn primary lg" data-keep="cotizacion.html#cotizador"><i data-icon="calculator"></i>Abrir el cotizador</a>
+        <a class="btn lg" data-keep="prototipo.html#/web"><i data-icon="globe"></i>Ver la web de demostración</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <span>Propuesta <b data-cfg="cotizacion.numero"></b> · Desarrollada por <b data-cfg="proveedor.nombre"></b> · <a data-cfg-href="proveedor.sitio" target="_blank" rel="noopener" data-cfg="proveedor.sitioTexto"></a></span>
+    <span class="muted">Precios en <span data-cfg="moneda.nombre"></span> (<span data-cfg="moneda.codigo"></span>)</span>
+  </div>
+</footer>
+
+<script src="js/icons.js"></script>
+<script src="config.js"></script>
+<script src="js/modules.js"></script>
+<script src="js/dependencies.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/presentacion.js"></script>
+</body>
+</html>

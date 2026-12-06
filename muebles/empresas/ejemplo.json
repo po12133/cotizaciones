@@ -1,0 +1,77 @@
+{
+  "empresa": {
+    "nombre": "Muebles Ejemplo",
+    "razonSocial": "Muebles Ejemplo S.R.L. (dato de ejemplo)",
+    "ciudad": "Cochabamba",
+    "pais": "Bolivia",
+    "direccionOficina": "Plaza Principal 14 de Septiembre (dirección de ejemplo)",
+    "direccionFabrica": "Parque Industrial, manzana 4 (dirección de ejemplo)",
+    "mapa": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2692.234157685484!2d-66.15743516311538!3d-17.3928666552395!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x93e373f71d56cae7%3A0x1044c8613655e441!2sPlaza%20Principal%2014%20de%20Septiembre!5e0!3m2!1ses-419!2sbo!4v1796599414032!5m2!1ses-419!2sbo",
+    "mapaTitulo": "Plaza Principal 14 de Septiembre (ubicación de ejemplo)",
+    "telefono": "+591 70000000",
+    "whatsapp": "+591 70000000",
+    "correo": "contacto@ejemplo.bo",
+    "facebook": "",
+    "instagram": "",
+    "tiktok": "",
+    "sitio": "",
+    "representante": "Nombre del representante",
+    "cargoRepresentante": "Gerencia general",
+    "logo": "assets/logos/ejemplo.svg",
+    "logoClaro": "assets/logos/ejemplo-claro.svg",
+    "descripcion": "Empresa que diseña, fabrica e instala muebles de melamina a medida para hogares, oficinas y negocios, con taller propio y atención por WhatsApp y redes sociales.",
+    "fuenteDescripcion": "Datos de ejemplo; se reemplazan con los de cada empresa.",
+    "segmentos": [
+      "Hogar",
+      "Oficinas",
+      "Negocios"
+    ],
+    "categoria": "Fabricación de muebles a medida",
+    "cobertura": "Ciudad principal y envíos al interior del país"
+  },
+  "plataforma": {
+    "nombre": "Muebles Studio",
+    "lema": "Del primer contacto a la garantía, en una sola plataforma."
+  },
+  "colores": {
+    "primario": "#2F4E74",
+    "primarioOscuro": "#1E3550",
+    "madera": "#8B5A2B",
+    "nogal": "#5C3A21",
+    "beige": "#EFE6D8",
+    "crema": "#FAF7F2",
+    "grafito": "#2E2826",
+    "acento": "#B9824A"
+  },
+  "moneda": {
+    "codigo": "BOB",
+    "simbolo": "Bs",
+    "nombre": "Bolivianos",
+    "tipoCambio": 12
+  },
+  "cotizacion": {
+    "numero": "COT-MUE-001",
+    "fechaEmision": "2026-12-06",
+    "vigenciaDias": 30,
+    "version": "1.0"
+  },
+  "precios": {},
+  "descuentoCompleto": 4500,
+  "perfil": {
+    "fuente": "Perfil de ejemplo de una empresa de muebles a medida.",
+    "pilares": [
+      "Diseño personalizado",
+      "Fabricación propia",
+      "Instalación incluida"
+    ],
+    "lineas": [
+      "Cocinas y reposteros",
+      "Roperos y vestidores",
+      "Escritorios y estaciones de trabajo",
+      "Recepciones y mostradores",
+      "Muebles de TV y centros de entretenimiento",
+      "Bibliotecas, estanterías y repisas",
+      "Exhibidores para negocios"
+    ]
+  }
+}

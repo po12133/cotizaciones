@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prototipo {plataforma}</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/prototipo.css">
+<script type="importmap">{"imports":{"three":"./assets/vendor/three/three.module.min.js","three/addons/":"./assets/vendor/three/addons/"}}</script>
+</head>
+<body class="booting">
+<a class="sr-only" href="#view">Saltar al contenido</a>
+<header class="ptop">
+  <a class="ptop-brand" data-keep="index.html" title="Volver a la propuesta">
+    <img data-cfg-src="empresa.logo" alt="Logotipo" width="150" height="34">
+  </a>
+  <div class="seg spaces" role="group" aria-label="Espacio de la demostración">
+    <button data-space="web" aria-pressed="false"><i data-icon="globe"></i><span>Web pública</span></button>
+    <button data-space="app" aria-pressed="false"><i data-icon="layout-dashboard"></i><span>Plataforma interna</span></button>
+    <button data-space="portal" aria-pressed="false"><i data-icon="user-round-check"></i><span>Portal del cliente</span></button>
+  </div>
+  <span class="spacer"></span>
+  <label class="ptop-field" title="Simulación de permisos por rol: no es seguridad real"><i data-icon="user"></i><select id="role" aria-label="Rol de demostración"></select></label>
+  <div class="seg modes" role="group" aria-label="Módulos visibles">
+    <button data-mode="full" aria-pressed="true" title="Mostrar toda la plataforma">Completa</button>
+    <button data-mode="contracted" aria-pressed="false" title="Mostrar solo los módulos seleccionados en la cotización">Contratados</button>
+  </div>
+  <button class="btn icon ghost" id="bell" aria-label="Notificaciones"><i data-icon="bell-ring"></i><span class="dot" id="bell-dot" hidden></span></button>
+  <button class="btn icon ghost" id="menu-data" aria-label="Datos de demostración"><i data-icon="database"></i></button>
+  <a class="btn sm ptop-quote" data-keep="cotizacion.html"><i data-icon="receipt"></i><span>Cotización</span></a>
+</header>
+<div class="demo-strip" id="demo-strip"></div>
+<div class="pshell" id="shell">
+  <nav class="pside" id="side" aria-label="Módulos"></nav>
+  <main class="pmain" id="view" tabindex="-1"></main>
+</div>
+
+<script src="js/icons.js"></script>
+<script src="config.js"></script>
+<script src="js/modules.js"></script>
+<script src="js/dependencies.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/cutting.js"></script>
+<script src="js/demo-data.js"></script>
+<script src="js/annotations.js" defer></script>
+<script src="assets/vendor/chart.umd.min.js" defer></script>
+<script src="assets/vendor/qrcode.js" defer></script>
+<script src="js/prototipo.js" defer></script>
+<script src="js/views/web.js" defer></script>
+<script src="js/views/cms.js" defer></script>
+<script src="js/views/comercial.js" defer></script>
+<script src="js/views/proyectos.js" defer></script>
+<script src="js/views/diseno.js" defer></script>
+<script src="js/views/fabrica.js" defer></script>
+<script src="js/views/posventa.js" defer></script>
+<script src="js/views/portal.js" defer></script>
+<script src="js/views/premium.js" defer></script>
+<script src="js/boot.js" defer></script>
+</body>
+</html>

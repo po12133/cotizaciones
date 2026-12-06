@@ -1,0 +1,6 @@
+{
+  "predeterminada": "ejemplo",
+  "empresas": [
+    { "id": "ejemplo", "nombre": "Muebles Ejemplo", "ciudad": "Cochabamba" }
+  ]
+}

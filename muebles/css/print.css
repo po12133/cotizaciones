@@ -1,0 +1,53 @@
+/* Impresión / PDF de la cotización. El tamaño de hoja (A4 o carta) lo inyecta cotizacion.js en #page-size. */
+@page { margin: 16mm 14mm 18mm; }
+@page {
+  @bottom-right { content: 'Página ' counter(page) ' de ' counter(pages); font: 8pt 'Inter', sans-serif; color: #77716A; }
+}
+@page :first { @bottom-left { content: none; } @bottom-right { content: none; } }
+
+@media print {
+  html, body { background: #fff !important; }
+  body { font-size: 10pt; color: #1D1D1F; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .propnav, .q-toolbar, .mbar, .no-print, .toasts, .modal-back, .mod-more, .cfg-tools, .auto-notice, .btn, .summary footer, .sim-inputs, .footer { display: none !important; }
+  .print-only { display: block !important; }
+  .wrap { max-width: none; padding: 0; }
+  .doc-sec { padding: 8mm 0 2mm; break-inside: auto; }
+  .doc-sec > .wrap > header { break-after: avoid; }
+  .doc-sec.page-break { break-before: page; }
+  h2, h3, h4 { break-after: avoid; }
+  table, .tbl tr, .mod-detail, .opp, .card, .g-row, .sim, .flow li, .arch-layer, .signs { break-inside: avoid; }
+  thead { display: table-header-group; }
+  .table-wrap, .gantt { overflow: visible; border-color: #ccc; }
+  .tbl th { background: #F3EFE9 !important; }
+
+  .cover { break-after: page; min-height: 240mm; padding: 20mm 12mm; display: flex; flex-direction: column; justify-content: center; }
+  .cover::after { opacity: .18; }
+
+  /* Cotizador impreso: solo filas seleccionadas y resumen en bloque. */
+  .configurator { display: block; }
+  .mod-row:not(.sel) { display: none; }
+  .cfg-group:not(:has(.mod-row.sel)) { display: none; }
+  .mod-main input { display: none; }
+  .mod-main { grid-template-columns: 34px 1fr auto; padding: 6px 10px; }
+  .summary { position: static; max-height: none; box-shadow: none; transform: none !important; margin-top: 6mm; break-inside: avoid; }
+  .summary .sbody { overflow: visible; }
+  .sum-block select, .summary select { border: 0; appearance: none; padding: 0; font-weight: 600; }
+  .gantt-inner { min-width: 0; }
+  .g-row { grid-template-columns: 60mm 1fr; }
+  .sims { grid-template-columns: repeat(3, 1fr); }
+  .sim input { border: 0 !important; padding: 0 !important; min-height: 0 !important; font-weight: 600; }
+  a { color: inherit; text-decoration: none; }
+  .space-ico, .mod-ic, .benefit-ico, .dep-chip, .badge { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+  /* Modos de impresión */
+  body.print-seleccion [data-print]:not([data-print~="seleccion"]) { display: none !important; }
+  body.print-resumen [data-print]:not([data-print~="resumen"]) { display: none !important; }
+  body.print-seleccion .mod-detail:not(.sel), body.print-seleccion .group-head.empty { display: none; }
+  body.print-resumen .cover { min-height: 0; break-after: auto; padding: 10mm; }
+  /* Resumen: una línea por módulo, sin detalles de dependencias, sin notas de alcance del hosting. */
+  body.print-resumen .mod-short, body.print-resumen .mod-meta, body.print-resumen .mod-ic, body.print-resumen #hosting .grid, body.print-resumen .gantt, body.print-resumen #partes .card:nth-child(2) { display: none !important; }
+  body.print-resumen .mod-main { padding: 3px 8px; grid-template-columns: 1fr auto; font-size: .82rem; }
+  body.print-resumen .mod-title { flex-wrap: nowrap; }
+  body.print-resumen .doc-sec.page-break { break-before: auto; }
+  body.print-resumen .doc-sec { padding-top: 5mm; }
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" role="img" aria-label="Muebles Ejemplo (logotipo de ejemplo)">
+  <title>Muebles Ejemplo — logotipo de ejemplo; reemplazar por el de cada empresa</title>
+  <rect x="4" y="10" width="60" height="60" fill="#FFFFFF"/>
+  <rect x="14" y="20" width="18" height="40" fill="#B9824A"/>
+  <rect x="36" y="20" width="18" height="18" fill="#B9824A"/>
+  <rect x="36" y="42" width="18" height="18" fill="#B9824A" opacity=".55"/>
+  <text x="80" y="47" font-family="Fraunces, Georgia, serif" font-weight="600" font-size="28" letter-spacing="1" fill="#FFFFFF">Muebles Ejemplo</text>
+  <text x="81" y="66" font-family="Inter, Arial, sans-serif" font-weight="600" font-size="10.5" letter-spacing="1.2" fill="#E5DCC8">DISEÑO Y FABRICACIÓN DE MUEBLES</text>
+</svg>

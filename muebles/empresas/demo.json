@@ -1,0 +1,30 @@
+{
+  "empresa": {
+    "nombre": "Muebles Andinos",
+    "razonSocial": "Empresa ficticia de demostración",
+    "ciudad": "Ciudad de ejemplo",
+    "pais": "Bolivia",
+    "direccionOficina": "Av. Ejemplo 123 (dirección ficticia)",
+    "direccionFabrica": "Zona Industrial s/n (dirección ficticia)",
+    "telefono": "+591 70000000",
+    "whatsapp": "+591 70000000",
+    "correo": "contacto@ejemplo.bo",
+    "facebook": "",
+    "instagram": "",
+    "tiktok": "",
+    "sitio": "",
+    "representante": "Nombre de ejemplo",
+    "cargoRepresentante": "Gerente general",
+    "logo": "assets/logos/demo.svg",
+    "logoClaro": "assets/logos/demo-claro.svg",
+    "descripcion": "Empresa ficticia usada para mostrar que la propuesta se reutiliza con otra marca, otros colores y otros precios.",
+    "fuenteDescripcion": "Datos ficticios de demostración.",
+    "segmentos": ["Hogar", "Oficinas", "Negocios"]
+  },
+  "plataforma": { "nombre": "Andinos Pro", "lema": "Tu taller de muebles, organizado de punta a punta." },
+  "colores": { "primario": "#2F4A3A", "primarioOscuro": "#1E3026", "madera": "#9A6B3F", "nogal": "#4E3524", "beige": "#ECE5D6", "crema": "#F7F5EF", "grafito": "#262626", "acento": "#C9A25E" },
+  "cotizacion": { "numero": "COT-DEMO-001", "fechaEmision": "2026-12-06", "vigenciaDias": 15, "version": "1.0" },
+  "precios": { "1": 2200, "13": 2200 },
+  "descuentoCompleto": 4000,
+  "descuentosAutorizados": [ { "id": "aliado", "name": "Cliente aliado", "pct": 7 } ]
+}

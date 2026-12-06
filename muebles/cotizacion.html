@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cotización {plataforma} · {empresa}</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/cotizacion.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/print.css">
+<style id="page-size">@page { size: A4; }</style>
+</head>
+<body class="booting page-quote print-completa">
+<header class="propnav">
+  <div class="wrap">
+    <a class="brand-pair" data-keep="index.html" aria-label="Inicio de la propuesta">
+      <img class="logo" data-cfg-src="empresa.logo" alt="Logotipo de la empresa cliente" width="180" height="40">
+    </a>
+    <nav aria-label="Propuesta">
+      <a data-keep="index.html">Inicio</a>
+      <a data-keep="cotizacion.html" aria-current="page">Cotización</a>
+      <a data-keep="prototipo.html">Prototipo</a>
+    </nav>
+    <div id="company"></div>
+  </div>
+</header>
+
+<div class="q-toolbar no-print">
+  <div class="wrap">
+    <select id="print-mode" aria-label="Contenido a imprimir">
+      <option value="completa">Cotización completa</option>
+      <option value="seleccion">Solo módulos seleccionados</option>
+      <option value="resumen">Resumen económico</option>
+    </select>
+    <select id="paper" aria-label="Tamaño de hoja">
+      <option value="A4">A4</option>
+      <option value="letter">Carta</option>
+    </select>
+    <button class="btn" id="btn-print"><i data-icon="printer"></i>Imprimir / PDF</button>
+    <span class="spacer"></span>
+    <button class="btn" id="btn-saved"><i data-icon="history"></i>Guardadas</button>
+    <button class="btn" id="btn-share"><i data-icon="share-2"></i>Compartir URL</button>
+  </div>
+</div>
+
+<main class="doc" id="main">
+  <!-- 1–5. Portada -->
+  <section class="cover" id="portada" data-print="completa seleccion resumen"></section>
+
+  <!-- 2–3. Partes -->
+  <section class="doc-sec" id="partes" data-print="completa seleccion resumen">
+    <div class="wrap">
+      <header><span class="num">01</span><h2>Datos de la propuesta</h2></header>
+      <div class="parties" id="parties"></div>
+    </div>
+  </section>
+
+  <section class="doc-sec" id="resumen" data-print="completa seleccion">
+    <div class="wrap">
+      <header><span class="num">02</span><h2>Resumen ejecutivo</h2></header>
+      <div class="prose" id="exec"></div>
+    </div>
+  </section>
+
+  <section class="doc-sec" id="perfil" data-print="completa seleccion" hidden>
+    <div class="wrap">
+      <header><span class="num">03</span><h2>Perfil de la empresa</h2></header>
+      <div id="perfil-body"></div>
+    </div>
+  </section>
+
+  <section class="doc-sec" id="objetivos" data-print="completa">
+    <div class="wrap">
+      <header><span class="num">04</span><h2>Objetivos de la propuesta</h2></header>
+      <ol class="objectives" id="objectives"></ol>
+    </div>
+  </section>
+
+  <section class="doc-sec" id="oportunidades" data-print="completa">
+    <div class="wrap">
+      <header><span class="num">05</span><h2>Oportunidades de mejora</h2></header>
+      <p class="muted">Situaciones frecuentes en empresas de muebles a medida. Se presentan como oportunidades para validar con el equipo, no como problemas confirmados.</p>
+      <div class="opps" id="opps"></div>
+    </div>
+  </section>
+
+  <section class="doc-sec page-break" id="solucion" data-print="completa">
+    <div class="wrap">
+      <header><span class="num">06</span><h2>Descripción general de la solución</h2></header>
+      <div class="grid g3" id="solution"></div>
+    </div>
+  </section>
+
+  <section class="doc-sec" id="flujo" data-print="completa">
+    <div class="wrap">
+      <header><span class="num">07</span><h2>Flujo de trabajo propuesto</h2></header>
+      <ol class="flow" id="flow" style="padding:0;margin:0"></ol>
+      <div class="flow-legend"><span><i style="background:var(--c-primary)"></i>Comercial</span><span><i style="background:var(--c-accent)"></i>Diseño y aprobación</span><span><i style="background:var(--c-walnut)"></i>Fábrica</span><span><i style="background:var(--ok)"></i>Instalación y posventa</span></div>
+      <p class="muted small" style="margin-top:12px">Las etapas son configurables: se ajustarán a los procesos reales de la empresa durante el levantamiento de requerimientos. Debajo de cada etapa se indica el módulo que la respalda.</p>
+    </div>
+  </section>
+
+  <section class="doc-sec" id="arquitectura" data-print="completa">
+    <div class="wrap">
+      <header><span class="num">08</span><h2>Arquitectura conceptual de la plataforma</h2></header>
+      <div class="arch" id="arch"></div>
+    </div>
+  </section>
+
+  <section class="doc-sec page-break" id="modulos" data-print="completa seleccion">
+    <div class="wrap">
+      <header><span class="num">09</span><h2>Descripción detallada de los módulos</h2></header>
+      <p class="muted">Cinco grupos con <span id="count-main"></span> módulos principales. Cada módulo indica su precio, sus dependencias técnicas obligatorias y el tiempo referencial de implementación aislada.</p>
+      <div id="catalog"></div>
+    </div>
+  </section>
+
+  <section class="doc-sec page-break" id="cotizador" data-print="completa seleccion resumen">
+    <div class="wrap">
+      <header><span class="num">10</span><h2>Cotizador interactivo</h2></header>
+      <div class="configurator">
+        <div>
+          <div class="cfg-tools no-print">
+            <button class="btn sm" id="sel-all"><i data-icon="list-checks"></i>Seleccionar los 32</button>
+            <button class="btn sm" id="sel-none"><i data-icon="rotate-ccw"></i>Limpiar selección</button>
+            <select class="input" id="pkg-select" style="width:auto;min-height:30px;padding:4px 8px;font-size:.82rem" aria-label="Aplicar paquete comercial"><option value="">Aplicar paquete…</option></select>
+            <span class="spacer"></span>
+            <a class="btn sm wood" id="btn-proto"><i data-icon="play"></i>Ver prototipo con esta selección</a>
+          </div>
+          <div class="notice auto-notice" id="auto-notice" hidden></div>
+          <div id="configurator"></div>
+          <div class="card tight no-print" id="independence"></div>
+        </div>
+        <aside class="summary" id="summary" aria-label="Resumen de inversión"></aside>
+      </div>
+      <div class="mbar no-print" id="mbar"></div>
+    </div>
+  </section>
+
+  <section class="doc-sec" id="paquetes" data-print="completa">
+    <div class="wrap">
+      <header><span class="num">11</span><h2>Paquetes comerciales</h2></header>
+      <p class="muted">Los paquetes son combinaciones de módulos, no productos independientes: el precio se calcula desde los módulos que incluyen y cualquier paquete puede personalizarse después de aplicarlo.</p>
+      <div class="table-wrap"><table class="tbl pkg-table" id="pkg-table"></table></div>
+      <p class="small muted" id="pkg-note" style="margin-top:10px"></p>
+    </div>
+  </section>
+
+  <section class="doc-sec" id="premium" data-print="completa">
+    <div class="wrap">
+      <header><span class="num">12</span><h2>Módulos premium</h2></header>
+      <p class="muted">Ampliaciones opcionales que no forman parte del descuento del proyecto principal. Las marcadas requieren evaluación técnica previa.</p>
+      <div class="table-wrap"><table class="tbl" id="premium-table"></table></div>
+    </div>
+  </section>
+
+  <section class="doc-sec page-break" id="tecnologias" data-print="completa">
+    <div class="wrap">
+      <header><span class="num">13</span><h2>Tecnologías propuestas</h2></header>
+      <p class="muted">Arquitectura sugerida para la <b>plataforma final</b>. El prototipo de esta propuesta se construyó con HTML, CSS y JavaScript para demostrar la experiencia; no usa estas tecnologías. Las piezas marcadas dependen de pruebas o licencias y se confirmarán tras la validación técnica.</p>
+      <div class="tech" id="tech"></div>
+    </div>
+  </section>
+
+  <section class="doc-sec" id="cronograma" data-print="completa seleccion resumen">
+    <div class="wrap">
+      <header><span class="num">14</span><h2>Cronograma estimado</h2></header>
+      <p id="sched-text"></p>
+      <div class="gantt"><div class="gantt-inner" id="gantt"></div></div>
+      <p class="small muted" style="margin-top:10px">Tiempos referenciales y configurables. Los módulos se desarrollan en paralelo cuando es posible, por eso el plazo no es la suma de los tiempos individuales. El cronograma definitivo depende de la entrega de información, archivos de SketchUp, validaciones y aprobaciones del cliente.</p>
+    </div>
+  </section>
+
+  <section class="doc-sec" id="hosting" data-print="completa seleccion resumen">
+    <div class="wrap">
+      <header><span class="num">15</span><h2>Hosting y soporte mensual</h2></header>
+      <div class="table-wrap"><table class="tbl" id="hosting-table"></table></div>
+      <div class="grid g2" style="margin-top:16px">
+        <div class="card tight"><h3>El hosting puede incluir, según el alcance</h3><ul class="small"><li>Servidor.</li><li>Certificado SSL.</li><li>Base de datos cuando corresponda.</li><li>Almacenamiento inicial.</li><li>Copias de seguridad.</li><li>Monitoreo de infraestructura.</li></ul>
+          <h3>El soporte puede incluir</h3><ul class="small"><li>Asistencia técnica.</li><li>Corrección de incidencias.</li><li>Actualizaciones de seguridad.</li><li>Mantenimiento de la aplicación.</li><li>Monitoreo.</li><li>Mejoras menores dentro de límites acordados.</li></ul></div>
+        <div class="card tight"><h3>No incluye</h3><ul class="small"><li>Nuevos módulos.</li><li>Desarrollo ilimitado.</li><li>Rediseños completos.</li><li>Almacenamiento ilimitado.</li><li>Servicios externos.</li><li>Licencias.</li><li>Consumo de inteligencia artificial.</li><li>Mensajes de WhatsApp.</li><li>Publicidad digital.</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="doc-sec" id="pago" data-print="completa seleccion resumen">
+    <div class="wrap">
+      <header><span class="num">16</span><h2>Forma de pago</h2></header>
+      <div id="payment"></div>
+    </div>
+  </section>
+
+  <section class="doc-sec page-break" id="alcance" data-print="completa seleccion">
+    <div class="wrap">
+      <header><span class="num">17</span><h2>Alcance y exclusiones</h2></header>
+      <div class="grid g2">
+        <div><h3>Incluye</h3><ul id="scope-in"></ul></div>
+        <div><h3>No incluye</h3><ul id="scope-out"></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="doc-sec" id="condiciones" data-print="completa seleccion resumen">
+    <div class="wrap">
+      <header><span class="num">18</span><h2>Condiciones comerciales</h2></header>
+      <ul class="cols2" id="conditions"></ul>
+    </div>
+  </section>
+
+  <section class="doc-sec" id="beneficios" data-print="completa">
+    <div class="wrap">
+      <header><span class="num">19</span><h2>Beneficios esperados y simuladores</h2></header>
+      <div class="grid g3" id="benefits" style="margin-bottom:24px"></div>
+      <div class="notice warn" style="margin-bottom:16px"><i data-icon="info"></i><span><b>Estimaciones hipotéticas.</b> Los simuladores son independientes del precio de desarrollo. No son beneficios garantizados ni datos reales de <span data-cfg="empresa.nombre"></span>: cada valor puede reemplazarse por cifras propias.</span></div>
+      <div class="sims" id="sims"></div>
+    </div>
+  </section>
+
+  <section class="doc-sec" id="contacto" data-print="completa seleccion resumen">
+    <div class="wrap">
+      <header><span class="num">20</span><h2>Información de contacto y conformidad</h2></header>
+      <div class="contact-grid" id="contact"></div>
+      <div class="signs" id="signs"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer no-print">
+  <div class="wrap">
+    <span>Desarrollado por <b data-cfg="proveedor.nombre"></b> · <a data-cfg-href="proveedor.sitio" target="_blank" rel="noopener" data-cfg="proveedor.sitioTexto"></a></span>
+    <a data-keep="prototipo.html">Ir al prototipo →</a>
+  </div>
+</footer>
+
+<script src="js/icons.js"></script>
+<script src="config.js"></script>
+<script src="js/modules.js"></script>
+<script src="js/dependencies.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/cotizacion.js"></script>
+</body>
+</html>

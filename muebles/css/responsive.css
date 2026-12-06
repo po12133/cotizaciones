@@ -1,0 +1,40 @@
+/* Ajustes responsive de presentación y cotización (solo pantalla: la hoja impresa no debe activar el diseño móvil). */
+@media screen and (max-width: 1100px) {
+  .configurator { grid-template-columns: minmax(0, 1fr) 320px; }
+  .sims { grid-template-columns: 1fr 1fr; }
+}
+@media screen and (max-width: 900px) {
+  .hero-grid, .two-col { grid-template-columns: 1fr; gap: var(--s5); }
+  .price-strip { grid-template-columns: 1fr 1fr; }
+  .price-strip > div:nth-child(3) { border-left: 0; }
+  .price-strip > div:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .configurator { grid-template-columns: 1fr; }
+  .summary { position: fixed; left: 0; right: 0; bottom: 0; top: auto; max-height: 82vh; border-radius: var(--r-lg) var(--r-lg) 0 0; z-index: 60; transform: translateY(100%); transition: transform .25s; box-shadow: var(--shadow-3); }
+  .summary.open { transform: none; }
+  .mbar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 55; background: var(--c-graphite); color: #fff; padding: 10px var(--s4); align-items: center; gap: var(--s3); box-shadow: 0 -4px 20px rgba(0, 0, 0, .15); }
+  .mbar b { font: 500 1.3rem var(--display); }
+  .mbar .btn { margin-left: auto; background: var(--c-accent); border-color: var(--c-accent); color: #fff; }
+  body.page-quote { padding-bottom: 64px; }
+  .parties, .contact-grid, .opps, .objectives { grid-template-columns: 1fr; }
+  .cover-meta { grid-template-columns: 1fr 1fr; }
+  .arch-layer { grid-template-columns: 1fr; }
+  .mod-detail { grid-template-columns: 44px 1fr; }
+  .mod-detail .p { grid-column: 2; text-align: left; }
+  .q-toolbar { top: 0; position: relative; }
+}
+@media screen and (max-width: 640px) {
+  .section { padding: var(--s7) 0; }
+  .hero { padding-top: var(--s5); }
+  .price-strip { grid-template-columns: 1fr; }
+  .price-strip > div { border-left: 0 !important; border-top: 1px solid var(--line); }
+  .ladder li { grid-template-columns: 30px 1fr auto; }
+  .ladder li .btn { display: none; }
+  .mod-main { grid-template-columns: 22px 1fr auto; gap: 10px; padding: 12px; }
+  .mod-ic { display: none; }
+  .mod-more { padding: 0 12px 12px 44px; }
+  .mod-more ul, .mod-detail ul, .cols2 { columns: 1; }
+  .sims { grid-template-columns: 1fr; }
+  .signs { grid-template-columns: 1fr; }
+  .g-row { grid-template-columns: 150px 1fr; }
+  .cta .row { width: 100%; }
+}

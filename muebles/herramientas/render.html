@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Generador de renders ilustrativos</title>
+<style>body{margin:0;background:#222}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"../assets/vendor/three/three.module.min.js","three/addons/":"../assets/vendor/three/addons/"}}</script>
+</head>
+<body>
+<script type="module">
+// Renders ilustrativos generados con los mismos modelos de la demostración (js/furniture.js).
+// Lo ejecuta herramientas/generar-imagenes.js mediante Chrome headless; no se publica.
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import * as F from '../js/furniture.js';
+
+const W = 1600, H = 1000;
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(W, H); renderer.setPixelRatio(1);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(renderer.domElement);
+const pmrem = new THREE.PMREMGenerator(renderer);
+const envTex = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+
+function stage(objects, o = {}) {
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(o.bg || 0xEDE8E0);
+  scene.environment = envTex; scene.environmentIntensity = o.env ?? 0.55;
+  scene.add(new THREE.HemisphereLight(0xFFF6EA, 0x8A7560, o.hemi ?? 0.5));
+  const sun = new THREE.DirectionalLight(0xFFF1DC, o.sun ?? 1.9);
+  sun.position.set(...(o.sunPos || [-6, 7, 4])); sun.castShadow = true;
+  sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -0.0004; sun.shadow.radius = 4;
+  const s = sun.shadow.camera; s.left = -8; s.right = 8; s.top = 8; s.bottom = -8; s.far = 30;
+  scene.add(sun);
+  objects.forEach((x) => scene.add(x));
+  return scene;
+}
+function cam(pos, target, fov = 42) {
+  const c = new THREE.PerspectiveCamera(fov, W / H, 0.05, 100); c.position.set(...pos); c.lookAt(new THREE.Vector3(...target)); return c;
+}
+function at(obj, x, z, ry = 0) { obj.position.set(x, 0, z); obj.rotation.y = ry; return obj; }
+
+const SHOTS = {
+  'hero-oficina': () => [stage([F.office()]), cam([-3.6, 2.1, 5.6], [0.6, 0.9, -0.8], 50)],
+  'gerencia': () => [stage([F.office()]), cam([-0.6, 1.45, 1.3], [0.6, 0.85, -2.2], 52)],
+  'recepcion': () => [stage([F.office({ main: 'nogal', reception: 'blanco' })]), cam([-1.2, 1.5, 4.6], [-2.6, 0.75, 1.3], 45)],
+  'sala-reuniones': () => [stage([F.office()]), cam([1.0, 1.9, 3.6], [3.4, 0.6, 0], 48)],
+  'cocina': () => [stage([F.room({ width: 4600, depth: 3600, window: true }), at(F.kitchen({ width: 3600 }), 0.3, -1.5), at(F.plant(), -1.9, -1.4)]), cam([0.4, 1.6, 2.6], [0.1, 1.1, -1.5], 52)],
+  'dormitorio': () => [stage([F.room({ width: 4600, depth: 4200 }), at(F.wardrobe({ width: 3000 }), 0.4, -1.8)]), cam([0.2, 1.5, 2.8], [0.3, 1.2, -1.8], 55)],
+  'sala-tv': () => [stage([F.room({ width: 5000, depth: 4200 }), at(F.tvUnit(), 0.3, -1.85), at(F.plant(), 1.9, -1.6)]), cam([-0.6, 1.4, 2.8], [0.2, 1.0, -1.8], 52)],
+  'tienda': () => [stage([F.room({ width: 6000, depth: 5000, window: false }), at(F.storeCounter(), 0, -0.6)]), cam([-1.2, 1.7, 4.2], [0.2, 1.0, -0.9], 50)],
+  // Pares antes / después con la misma cámara.
+  'antes-oficina': () => [stage([F.room({ width: 9000, depth: 6500, bare: true, clutter: true })], { env: 0.4 }), cam([-3.6, 2.1, 5.6], [0.6, 0.9, -0.8], 50)],
+  'despues-oficina': () => [stage([F.office()]), cam([-3.6, 2.1, 5.6], [0.6, 0.9, -0.8], 50)],
+  'antes-cocina': () => [stage([F.room({ width: 4600, depth: 3600, bare: true, clutter: true })], { env: 0.4 }), cam([0.4, 1.6, 2.6], [0.1, 1.1, -1.5], 52)],
+  'despues-cocina': () => [stage([F.room({ width: 4600, depth: 3600, window: true }), at(F.kitchen({ width: 3600 }), 0.3, -1.5), at(F.plant(), -1.9, -1.4)]), cam([0.4, 1.6, 2.6], [0.1, 1.1, -1.5], 52)],
+  'antes-dormitorio': () => [stage([F.room({ width: 4600, depth: 4200, bare: true, clutter: true })], { env: 0.4 }), cam([0.2, 1.5, 2.8], [0.3, 1.2, -1.8], 55)],
+  'despues-dormitorio': () => [stage([F.room({ width: 4600, depth: 4200 }), at(F.wardrobe({ width: 3000 }), 0.4, -1.8)]), cam([0.2, 1.5, 2.8], [0.3, 1.2, -1.8], 55)]
+};
+window.SHOT_NAMES = Object.keys(SHOTS);
+window.renderShot = (name, type = 'image/jpeg', q = 0.86) => {
+  const [scene, camera] = SHOTS[name]();
+  renderer.render(scene, camera);
+  return renderer.domElement.toDataURL(type, q);
+};
+window.swatches = () => Object.keys(F.FINISHES).map((id) => ({ id, url: F.finishSwatch(id) }));
+window.READY = true;
+</script>
+</body>
+</html>
